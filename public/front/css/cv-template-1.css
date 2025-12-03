@@ -1,0 +1,51 @@
+.cv-template {
+    font-family: 'Arial', sans-serif;
+    color: #333;
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+.cv-block {
+  border: 1px dashed #333;
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: #f9f9f9;
+}
+
+.cv-block:focus{
+    outline: 2px solid blue;
+}
+
+.block-title {
+    font-size: 24px;
+    color: #007bff;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #007bff;
+    padding-bottom: 5px;
+}
+
+.cv-name {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.cv-email,
+.cv-phone {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.education-item,
+.experience-item {
+    margin-bottom: 10px;
+}
+
+.skills-list {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.skills-list li {
+    font-size: 16px;
+    margin-bottom: 5px;
+}

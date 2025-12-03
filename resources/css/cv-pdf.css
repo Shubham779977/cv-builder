@@ -1,0 +1,46 @@
+/* resources/css/cv-pdf.css */
+@page { size: A4; margin: 0; }
+
+.cv-page{
+  width:210mm; min-height:297mm;
+  padding:14mm 12mm;
+  background:#fff; color:#111827;
+  font:11pt/1.35 DejaVu Sans, sans-serif;
+  box-sizing:border-box;
+}
+
+/* Stop per-letter paging */
+.cv-page, .cv-page *{
+  page-break-before:auto !important;
+  page-break-after:auto !important;
+  page-break-inside:auto !important;
+  white-space:normal !important;
+  word-break:normal !important;
+}
+
+/* Inline text stays inline */
+.cv-page span, .cv-page a, .cv-page i, .cv-page b, .cv-page em, .cv-page strong, .cv-page small{
+  display:inline !important; float:none !important;
+}
+
+/* Block structure */
+.cv-page div, .cv-page p, .cv-page h1, .cv-page h2, .cv-page h3,
+.cv-page ul, .cv-page ol, .cv-page li, .cv-page section{
+  display:block !important;
+}
+
+/* Spacing & type */
+.cv-page .name{ font-size:20pt; margin:0 0 4mm; font-weight:700; }
+.cv-page .headline{ font-size:13pt; margin:0 0 2mm; }
+.cv-page .contact{ margin:0 0 4mm; }
+.cv-page .section{ margin-bottom:6mm; }
+.cv-page .section-title{ font-weight:700; margin:0 0 2mm; }
+.cv-page .edu-row{ margin:0 0 1.5mm; }
+
+/* Absolutely forbid dashboard preview hacks */
+[class*=cv-wrap-new], .your-cvs-card-img, [style*="transform"], [style*="position:absolute"], [style*="left:-9999px"]{
+  transform:none !important; position:static !important; left:auto !important; top:auto !important; opacity:1 !important;
+}
+
+/* Hide editor-only UI if any slips in */
+.block.highlight, .tip-bubble, .signbox{ display:none !important; }

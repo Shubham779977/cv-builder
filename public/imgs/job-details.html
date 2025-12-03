@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="en">
+   <head>
+      <!-- Required meta tags -->
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+      <!-- Bootstrap CSS -->
+      <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+      <!-- Custom CSS -->
+      <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.0/css/all.css">
+      <link rel="stylesheet" type="text/css" href="assets/slick/slick.css" />
+      <link rel="stylesheet" href="css/style.css">
+      <title>Career companion for International students</title>
+   </head>
+   <body>
+      <!-- Button trigger modal -->
+    
+      <!-- Modal -->
+      <div class="modal fade" id="job-report-modal" tabindex="-1" data-bs-backdrop="static" data-bs-keyboard="false"  aria-labelledby="job-report-modalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-job">
+          <div class="modal-content">
+            <a href="#" class="back-btn f-15" data-bs-dismiss="modal" ><svg width="9" style="margin-right:13px" height="17" viewBox="0 0 9 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+               <path fill-rule="evenodd" clip-rule="evenodd" d="M7.70599 0.984375L8.79492 2.01599L2.53358 8.62518L8.79492 15.2344L7.70599 16.266L0.467331 8.62518L7.70599 0.984375Z" fill="#ADB1D7"/>
+               </svg> Back</a> 
+               <div class="modal-header bg-light">
+                  <div class="job-card card p-0 m-0 border-0 bg-transparent">
+                     <div class="job-logo">
+                        <img src="imgs/g-logo.svg" class="img-fluid" alt="">
+                     </div>
+                     <div class="job-list-body">
+                        <a href="job-details.html">
+                           <h4>College Intern - Mechanical Engineer (6 Months)</h4>
+                        </a>
+                        <ul class="list-unstyled">
+                           <li><img src="imgs/building-house.svg" alt="">Log 9 Materials</li>
+                          
+                        </ul>
+                     </div>
+                   
+                  </div>
+               </div>
+            <div class="modal-body job-rep-con">
+              <p>Please select why you want to report this job.</p>
+              <ul class="list-unstyled mb-0">
+                 <li>
+                  <div class="checkbox-custom">
+                     <span>
+                     <input type="radio" id="Jobs" name="Jobs">
+                      <span>
+                        <img src="imgs/unchecked.svg" alt="">
+                        <img src="imgs/checked.svg" alt="">
+                      </span>
+                      Link has expired  </span></div>
+                 </li>
+                 <li>
+                  <div class="checkbox-custom">
+                     <span>
+                     <input type="radio" id="Jobs" name="Jobs">
+                      <span>
+                        <img src="imgs/unchecked.svg" alt="">
+                        <img src="imgs/checked.svg" alt="">
+                      </span>
+                      Company doesn’t sponsor the work visa  </span></div>
+                 </li>
+                 <li>
+                  <div class="checkbox-custom">
+                     <span>
+                     <input type="radio" id="Jobs" name="Jobs">
+                      <span>
+                        <img src="imgs/unchecked.svg" alt="">
+                        <img src="imgs/checked.svg" alt="">
+                      </span>
+                      Applications close for this job  </span></div>
+                 </li>
+                 <li>
+                  <div class="checkbox-custom">
+                     <span>
+                     <input type="radio" id="Jobs" name="Jobs">
+                      <span>
+                        <img src="imgs/unchecked.svg" alt="">
+                        <img src="imgs/checked.svg" alt="">
+                      </span>
+                      Other  </span></div>
+
+                      <div class="add_reason">
+                         <textarea class="form-control" placeholder="Pelase Type the reason"></textarea>
+                      </div>
+                 </li>
+              </ul>
+              <div class="btn-right text-end">
+                 <a href="" class="btn btn-primary">Submit</a>
+              </div>
+            </div>
+           
+          </div>
+        </div>
+      </div>
+      
+      <!-- Modal -->
+      <div class="modal fade" id="job_modal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content modal-job">
+            <div class="modal-header bg-light">
+               <div class="job-card card p-0 m-0 border-0 bg-transparent">
+                  <div class="job-logo">
+                     <img src="imgs/g-logo.svg" class="img-fluid" alt="">
+                  </div>
+                  <div class="job-list-body">
+                     <a href="job-details.html">
+                        <h4>College Intern - Mechanical Engineer (6 Months)</h4>
+                     </a>
+                     <ul class="list-unstyled">
+                        <li><img src="imgs/building-house.svg" alt="">Log 9 Materials</li>
+                       
+                     </ul>
+                  </div>
+                
+               </div>
+            </div>
+            <div class="modal-body text-center">
+             <p>Did you applied for this job?</p>
+             <div class="btn-modal">
+                <a href="" class="btn btn-primary">
+                  <svg style="margin-right:15px" width="16" height="12" viewBox="0 0 16 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <path fill-rule="evenodd" clip-rule="evenodd" d="M14.1104 7.13144L0.188475 7.13144L0.188476 5.63144L14.1104 5.63144L14.1104 7.13144Z" fill="white"/>
+                     <path fill-rule="evenodd" clip-rule="evenodd" d="M13.3781 6.38134L9.03968 2.0431L10.1003 0.982424L15.4994 6.38132L10.1003 11.7804L9.03967 10.7197L13.3781 6.38134Z" fill="white"/>
+                     </svg>
+                      Yes
+                </a>
+               
+             </div>
+             <div class="btn-modal">
+             <a href=""  class="btn btn-outline-primary">
+               <svg width="19" style="margin-right:15px" height="22" viewBox="0 0 19 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M9.93507 16.5149L9.50046 16.3052L9.06584 16.5149L1 20.4071V1H18V20.407L9.93507 16.5149Z" stroke="#3E55F9" stroke-width="2"/>
+                  </svg>
+                  
+                  No
+             </a>
+             </div>
+             <div class="save-later">
+                <a href="" class="f-15"><svg style="margin-right:5px"  width="14" height="18" viewBox="0 0 14 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M7.00031 13.8117L13.75 17.25L13.75 0.75L0.25 0.75L0.25 17.25L7.00031 13.8117ZM1.67105 14.8607L7.00034 12.1461L12.3289 14.8606L12.3289 2.25L1.67105 2.25L1.67105 14.8607Z" fill="#3E55F9"/>
+                  </svg>
+                   Save job for later</a>
+                   <a href="" class="f-15" data-bs-toggle="modal" data-bs-target="#job-report-modal" data-bs-dismiss="modal" ><svg width="17" style="margin-right:5px" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <path d="M6.825 2.74957L11.175 2.74957L14.25 5.82457L14.25 10.1746L14.085 10.3396L15.15 11.3971L15.75 10.7971L15.75 5.20207L11.7975 1.24957L6.2025 1.24957L5.6025 1.84957L6.66 2.91457L6.825 2.74957Z" fill="#3E55F9"/>
+                     <path d="M9 11.7496C9.41421 11.7496 9.75 11.4138 9.75 10.9996C9.75 10.5854 9.41421 10.2496 9 10.2496C8.58579 10.2496 8.25 10.5854 8.25 10.9996C8.25 11.4138 8.58579 11.7496 9 11.7496Z" fill="#3E55F9"/>
+                     <path d="M9.75 5.99707V4.24957H8.25V4.49707L9.75 5.99707ZM1.8075 0.18457L0.75 1.24207L3.48 3.97207L2.25 5.20207L2.25 10.7971L6.2025 14.7496L11.7975 14.7496L13.0275 13.5196L15.7575 16.2496L16.815 15.1921L1.8075 0.18457ZM11.175 13.2496L6.825 13.2496L3.75 10.1746L3.75 5.82457L4.5375 5.03707L11.9625 12.4621L11.175 13.2496Z" fill="#3E55F9"/>
+                     </svg>
+                     
+                     Report this job</a>
+             </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal -->
+      <div class="modal fade modal-job2" id="job_modal2" data-bs-keyboard="false" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content modal-job">
+            <div class="modal-header bg-light">
+               <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+               <div class="job-card card p-0 m-0 border-0 bg-transparent">
+                  <div class="job-logo">
+                     <img src="imgs/g-logo.svg" class="img-fluid" alt="">
+                  </div>
+                  <div class="job-list-body">
+                     <a href="job-details.html">
+                        <h4>College Intern - Mechanical Engineer (6 Months)</h4>
+                     </a>
+                     <ul class="list-unstyled">
+                        <li><img src="imgs/building-house.svg" alt="">Log 9 Materials</li>
+                     </ul>
+                  </div>
+               </div>
+            </div>
+            <div class="modal-body text-center">
+               <div class="stap_ac">
+                  <ul>
+                     <li class="completed active"><span>1</span></li>
+                     <li><span>2</span></li>
+                  </ul>
+               </div>
+               <div class="form_question" style="display:none;">
+                  <div class="list_question">
+                     <h5>Q1. Description of question one Description of question one Description of question one</h5>
+                     <ul>
+                        <li>
+                           <div class="form-check">
+                             <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault1" checked>
+                             <label class="form-check-label" for="flexRadioDefault1">
+                               Answer option 1
+                             </label>
+                           </div>
+                        </li>
+                        <li>
+                           <div class="form-check">
+                             <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault2">
+                             <label class="form-check-label" for="flexRadioDefault2">
+                               Answer option 2
+                             </label>
+                           </div>
+                        </li>
+                        <li>
+                           <div class="form-check">
+                             <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault3">
+                             <label class="form-check-label" for="flexRadioDefault3">
+                               Answer option 3
+                             </label>
+                           </div>
+                        </li>
+                        <li>
+                           <div class="form-check">
+                             <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault4">
+                             <label class="form-check-label" for="flexRadioDefault4">
+                               Answer option 4
+                             </label>
+                           </div>
+                        </li>
+                     </ul>
+                  </div>
+                  <div class="list_question">
+                     <h5>Q2. Description of question one Description of question one Description of question one</h5>
+                     <ul>
+                        <li>
+                           <div class="form-check">
+                             <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault5" checked>
+                             <label class="form-check-label" for="flexRadioDefault5">
+                               Answer option 1
+                             </label>
+                           </div>
+                        </li>
+                        <li>
+                           <div class="form-check">
+                             <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault6">
+                             <label class="form-check-label" for="flexRadioDefault6">
+                               Answer option 2
+                             </label>
+                           </div>
+                        </li>
+                        <li>
+                           <div class="form-check">
+                             <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault7">
+                             <label class="form-check-label" for="flexRadioDefault7">
+                               Answer option 3
+                             </label>
+                           </div>
+                        </li>
+                        <li>
+                           <div class="form-check">
+                             <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault8">
+                             <label class="form-check-label" for="flexRadioDefault8">
+                               Answer option 4
+                             </label>
+                           </div>
+                        </li>
+                     </ul>
+                  </div>
+                  <div class="list_question">
+                     <h5>Q3. Description of question one Description of question one Description of question one</h5>
+                     <ul>
+                        <li>
+                           <div class="form-check">
+                             <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault9" checked>
+                             <label class="form-check-label" for="flexRadioDefault9">
+                               Answer option 1
+                             </label>
+                           </div>
+                        </li>
+                        <li>
+                           <div class="form-check">
+                             <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault10">
+                             <label class="form-check-label" for="flexRadioDefault10">
+                               Answer option 2
+                             </label>
+                           </div>
+                        </li>
+                        <li>
+                           <div class="form-check">
+                             <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault11">
+                             <label class="form-check-label" for="flexRadioDefault11">
+                               Answer option 3
+                             </label>
+                           </div>
+                        </li>
+                        <li>
+                           <div class="form-check">
+                             <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault12">
+                             <label class="form-check-label" for="flexRadioDefault12">
+                               Answer option 4
+                             </label>
+                           </div>
+                        </li>
+                     </ul>
+                  </div>
+                  <div class="next_stap">Yay!! You've passed this teat. Please submit your resume for this in next step.</div>
+                  <div class="next_btn text-center">
+                     <a href="#" class="btn btn-primary">Next</a>
+                  </div>
+               </div>
+               <div class="modal_form" style="display:none;">
+                  <form class="frm_modal">
+                     <div class="form-group">
+                        <input type="text" name="" placeholder="Name Surname">
+                     </div>
+                     <div class="form-group">
+                        <input type="email" name="" placeholder="emailaddress@gmail.com">
+                     </div>
+                     <div class="form-group">
+                        <input type="text" name="" placeholder="University Name">
+                     </div>
+                     <div class="form-group">
+                        <input type="file" name="">
+                     </div>
+                     <div class="form-group w-100">
+                        <textarea placeholder="Max 1000 words"></textarea>
+                     </div>
+                     <div class="w-100 text-center mb-4">
+                        <a href="#" class="btn btn-primary">Apply Now</a>
+                        <a href="#" class="btn btn-secondary">Save for Later</a>
+                     </div>
+                  </form>
+               </div>
+               <div class="successfully_msg">
+                  <img src="imgs/cong_message.png">
+                  <h2>Application Submitted Successfully</h2>
+               </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal fade modal-job2 message_success" id="job_modal1" data-bs-keyboard="false" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content modal-job">
+            <div class="modal-header border-0">
+               <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="successfully_msg">
+               <img src="imgs/cong_message.png">
+               <h2>Application Submitted Successfullysss</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- top bar -->
+      <div class="note-bar-top bg-primary text-center py-2">
+         <div class="container-xxl ">
+            <p class="m-0 text-white small opacity-60 f-14">Check the COVID-19 guidelines for UK <a href="#">Click here</a>
+               <button type="button" class="btn-close btn-close-white" aria-label="Close"></button>
+            </p>
+         </div>
+      </div>
+      <!-- end top bar -->
+      <!-- header -->
+      <div class="header bg-light" style="background-image: url(imgs/header-bg.svg);">
+      <nav class="navbar navbar-expand-lg navbar-light bg-transparent">
+         <div class="container-xxl">
+            <a class="navbar-brand me-0" href="index.html"><img src="imgs/logo.svg" alt=""></a>
+            <button class="btn-con btn">
+               <img src="imgs/uk.svg" alt="">UK 
+               <svg width="16" height="10" viewBox="0 0 16 10"
+                  fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path fill-rule="evenodd" clip-rule="evenodd"
+                     d="M0.046875 1.77545L1.07849 0.686523L7.68768 6.94786L14.2969 0.686523L15.3285 1.77545L7.68768 9.01411L0.046875 1.77545Z"
+                     fill="#ADB1D7" />
+               </svg>
+            </button>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+               aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+               <ul class="navbar-nav ms-auto">
+                  <li class="nav-item">
+                     <a class="nav-link active" aria-current="page" href="#">For Universities</a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="#">For Employers</a>
+                  </li>
+                  <li class="nav-item dropdown border-left">
+                     <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        Resources 
+                        <svg width="16" height="9" viewBox="0 0 16 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+                           <path fill-rule="evenodd" clip-rule="evenodd" d="M0.230469 1.29401L1.26209 0.205078L7.87128 6.46642L14.4805 0.205078L15.5121 1.29401L7.87128 8.53267L0.230469 1.29401Z" fill="#ADB1D7"/>
+                        </svg>
+                     </a>
+                     <div class="dropdown-menu mega-dropdown" aria-labelledby="navbarDropdown">
+                        <div class="row">
+                           <div class="col-sm-6">
+                              <div class="link_list">
+                                 <a href="" >
+                                    <div class="media">
+                                       <div class="media-icon">
+                                          <img src="imgs/default2.svg" alt="">
+                                       </div>
+                                       <div class="media-body">
+                                          <p class="f-15">Immigration Guides</p>
+                                          <span>For students in UK</span>
+                                       </div>
+                                    </div>
+                                 </a>
+                                 <a href="" >
+                                    <div class="media">
+                                       <div class="media-icon">
+                                          <img src="imgs/default2.svg" alt="">
+                                       </div>
+                                       <div class="media-body">
+                                          <p class="f-15">Career Guides</p>
+                                          <span>For home countries job market</span>
+                                       </div>
+                                    </div>
+                                 </a>
+                                 <a href="" >
+                                    <div class="media">
+                                       <div class="media-icon">
+                                          <img src="imgs/default2.svg" alt="">
+                                       </div>
+                                       <div class="media-body">
+                                          <p class="f-15">CV Builder</p>
+                                          <span>Download your profile details as CV</span>
+                                       </div>
+                                    </div>
+                                 </a>
+                                 <a href="" >
+                                    <div class="media">
+                                       <div class="media-icon">
+                                          <img src="imgs/default2.svg" alt="">
+                                       </div>
+                                       <div class="media-body">
+                                          <p class="f-15">Workshops & webinars</p>
+                                          <span>for par</span>
+                                       </div>
+                                    </div>
+                                 </a>
+                              </div>
+                           </div>
+                           <div class="col-sm-6">
+                              <div class="link_list big">
+                                 <a href="blog.html" >
+                                    <div class="media">
+                                       <div class="media-icon">
+                                          <img src="imgs/default2.svg" alt="">
+                                       </div>
+                                       <div class="media-body">
+                                          <p class="f-15">Blogs</p>
+                                          <span>For students in UK</span>
+                                       </div>
+                                    </div>
+                                 </a>
+                                 <a href="" >
+                                    <div class="media">
+                                       <div class="media-icon">
+                                          <img src="imgs/default2.svg" alt="">
+                                       </div>
+                                       <div class="media-body">
+                                          <p class="f-15">FAQ’s & support center</p>
+                                          <span>For students in UK</span>
+                                       </div>
+                                    </div>
+                                 </a>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </li>
+               </ul>
+               <a class="nav-link btn ms-3" href="login.html">Login/Signup</a>
+               <div class="toggle-bar ms-3">
+                  <button class="btn">
+                     <svg width="26" height="21" viewBox="0 0 26 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M0.123047 0H25.123V2.38616H0.123047V0Z" fill="#ADB1D7" />
+                        <path d="M0.123047 8.83283H25.123V11.219H0.123047V8.83283Z" fill="#ADB1D7" />
+                        <path d="M0.123047 17.6659H25.123V20.0521H0.123047V17.6659Z" fill="#ADB1D7" />
+                     </svg>
+                  </button>
+               </div>
+            </div>
+         </div>
+      </nav>
+      <section class="hiro bg-transparent py-42-145">
+         <div class="container">
+            <div class="space-222"></div>
+      </section>
+      </div> 
+      <!-- hiro -->
+      <!-- job details -->
+      <section class="job-details-se bg-light">
+         <div class="container">
+            <a href="" class="back"><svg width="9" style="margin-right:13px;" height="17" viewBox="0 0 9 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M7.70599 0.984375L8.79492 2.01599L2.53358 8.62518L8.79492 15.2344L7.70599 16.266L0.467331 8.62518L7.70599 0.984375Z" fill="#ADB1D7"/>
+              </svg>
+              Back to jobs</a>
+            <div class="job-details-card">
+               <div class="row">
+                  <div class="col-lg-8">
+                     <div class="job-logo">
+                        <a href=""><img src="imgs/job-logo.svg" alt="" /></a>
+                     </div>
+                     <div class="job-details-card-header">
+                        <h3>College Intern - Mechanical Engineer (6 Months)</h3>
+                        <ul class="list-unstyled">
+                           <li><img src="imgs/building-house.svg" alt=""/>Log 9 Materials</li>
+                           <li><img src="imgs/Internship-job.svg" alt=""/>Internship</li>
+                           <li><img src="imgs/location-icon.svg" alt=""/>London</li>
+                           <li><img src="imgs/view-icon.svg" alt=""/>20 Views</li>
+                        </ul>
+                     </div>
+                     <div class="job-details-card-body">
+                        <h4>Job Description</h4>
+                        <p>Keeping a record of everything you’ve applied for can really optimise your job search. Gone will be the days of forgetting applications, and scrambling to find the resume you sent that has since been updated multiple times. Keeping a record of who and where you’ve applied to can make the difference, as you’ll be able to track when you need to send a follow-up email, and easily recall the names of potential future bosses/managers. 
+                        </p>
+                        <p>
+                           International students have shared that they apply to upwards of 50 openings on an average, and the highest we’ve heard is 190! When you’re applying for so many job openings, it’s hard to keep a mental note of where you’re at with each of these opportunities. Keeping this record can also soften the blow of a rejection, which is an inevitable part of the job hunt. Anooshka Pathak, Procurement Graduate at Rolls Royce, shared, “the one thing that helped me was to keep a record in a spreadsheet with details of the companies I had applied to and the updates on each application, to follow-up on each application. I was inundated with emails. So keeping the spreadsheet helped me understand that it is fine - it is not the end of the world if I don't get this one job, because I have 20 more I applied to. I applied to almost every job that was listed for about 6 months on Student Circus. I did get a lot of callbacks for interviews and tests. ”
+                        </p>
+                        <p>
+                           Another great part of having a record is the fact that it’s also evidence of the hard work of job hunting. So when you’re feeling a bit down by a seeming lack of progress on the job front, you can always have a look at the length of your record and be proud of the effort that you’ve put in!
+                        </p>
+                        <h4>How to keep a record</h4>
+                        <p>The best way to keep a record is by making an Excel/Sheets spreadsheet with rows that easily distinguish between jobs/companies/industries. All you need to do is add jobs to each row each time that you’re done with an application and watch it grow in size. You can also keep it old school by taking pen to paper and listing each job you apply for that way. If you’re doing it this way, it’s best to keep the record in a file or stapled together, so that you won’t lose any pages. </p>
+                        <p>
+                           You can also find a job tracker on Student Circus too! Map My Journey helps students keep a track of all their job applications. It works by automatically picking up jobs that you have applied for on Student Circus, and you also have the option of manually adding other jobs that you’ve applied for outside of Student Circus. As well as being visually arresting, students can also add reminders and alerts for each of the jobs that they’ve applied for. 
+                        </p>
+                        <h4>In your record you should be tracking the following things:</h4>
+                        <ol>
+                           <li>Job title/Graduate Scheme Title</li>
+                           <li>Company name: If you’re doing a very broad search, it’s worth grouping company names into the relevant career fields that they’re in too.
+                           </li>
+                           <li>Contact Information: Name of contact person(s), mail address, email address and phone numbers you deal with throughout the process.
+                           </li>
+                           <li>Application type: Did you apply via an online form or did you email them?
+                           </li>
+                           <li>Source of job lead: Did you find out about the position through a referral, online job board, recruitment agency, company website or advertisement? Try and keep a copy of the job posting as it could be removed after the application date expires.
+                           </li>
+                           <li>Materials sent: Include details of the version of your resume you sent, as well as the cover letter and other items that may be requested such as transcripts and work samples.
+                           </li>
+                           <li>Date applied
+                           </li>
+                           <li>Date of intended follow-up
+                           </li>
+                           <li>Results of each application, e.g: an invitation to interview; request for more information; rejection; job offer.
+                           </li>
+                           <li>Feedback: We always encourage international graduates to seek feedback from the hiring manager, especially if you’d made it past the initial tests &amp; met the manager in an interview or assessment centre. Record this feedback and incorporate suitable changes to the newer, upcoming applications you will make. </li>
+                        </ol>
+                       <div class="pt-50">
+                        <a href=""  data-bs-toggle="modal" data-bs-target="#job_modal" class="btn btn-primary px-5 mb-4">Apply now</a>
+
+                        <p class="f-15-new">Remember to mention Student Circus <br> when contacting employers!</p>
+
+                        
+                       </div>
+                       <div class="job_before_login">
+                        
+                        <div class="login_access_pro">
+                           <div class="left">
+                            <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <path d="M5.90039 62.0004C2.60039 62.0004 1.10039 59.6004 2.60039 56.7004L29.3004 4.20039C30.8004 1.30039 33.2004 1.30039 34.7004 4.20039L61.4004 56.7004C62.9004 59.6004 61.4004 62.0004 58.1004 62.0004H5.90039Z" fill="#FFCE31"/>
+                              <path d="M27.7995 23.5992L30.5995 42.0992C30.8995 43.8992 33.1995 43.8992 33.4995 42.0992L36.1995 23.5992C36.6995 16.3992 27.2995 16.3992 27.7995 23.5992Z" fill="#231F20"/>
+                              <path d="M31.9998 53.7984C34.3194 53.7984 36.1998 51.918 36.1998 49.5984C36.1998 47.2788 34.3194 45.3984 31.9998 45.3984C29.6802 45.3984 27.7998 47.2788 27.7998 49.5984C27.7998 51.918 29.6802 53.7984 31.9998 53.7984Z" fill="#231F20"/>
+                            </svg>
+                              <div class="left_con">
+                                <h3 class="h4">Login to view the job description</h3>
+                                <a href="" class="btn btn-primary">Login/Register</a>
+                              </div>
+                           </div>
+                           <div class="right_con">
+                              <img src="imgs/login_acc.png" width="210" alt="" class="img-fulid">
+                           </div>
+                        </div>
+                      
+                        </div>
+                       
+                     </div>
+                     
+                  </div>
+                  <div class="col-lg-4">
+                     <div class="job-right">
+                       <a href=""  data-bs-toggle="modal" data-bs-target="#job_modal" class="btn btn-primary w-100">Apply Now <svg class="ms-2" width="16" height="12" viewBox="0 0 16 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M14.1104 7.13144L0.188475 7.13144L0.188476 5.63144L14.1104 5.63144L14.1104 7.13144Z" fill="white"/>
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M13.3781 6.38134L9.03968 2.0431L10.1003 0.982424L15.4994 6.38132L10.1003 11.7804L9.03967 10.7197L13.3781 6.38134Z" fill="white"/>
+                        </svg>
+                        </a>
+                        <a href=""  data-bs-toggle="modal" data-bs-target="#job_modal2" class="btn btn-primary w-100">Apply Now <svg class="ms-2" width="16" height="12" viewBox="0 0 16 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M14.1104 7.13144L0.188475 7.13144L0.188476 5.63144L14.1104 5.63144L14.1104 7.13144Z" fill="white"/>
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M13.3781 6.38134L9.03968 2.0431L10.1003 0.982424L15.4994 6.38132L10.1003 11.7804L9.03967 10.7197L13.3781 6.38134Z" fill="white"/>
+                        </svg>
+                        </a>
+                        <a href=""  data-bs-toggle="modal" data-bs-target="#job_modal" class="btn btn-job w-100"> <svg width="15" height="18" viewBox="0 0 15 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M7.50031 13.8117L14.25 17.25L14.25 0.75L0.75 0.75L0.75 17.25L7.50031 13.8117ZM2.17105 14.8607L7.50034 12.1461L12.8289 14.8606L12.8289 2.25L2.17105 2.25L2.17105 14.8607Z" fill="#F5BE3F"/>
+                          </svg>
+                           Save job for later
+                          </a>
+                          <a href=""  data-bs-toggle="modal" data-bs-target="#job_modal" class="btn btn-Company w-100"> <svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M8.50083 15.5C8.50373 15.4974 8.50663 15.4948 8.50953 15.4922C8.86338 15.1735 9.24734 14.8478 9.652 14.5114C9.85341 14.344 10.0599 14.1739 10.2704 14.0008L10.2787 13.9941C12.5186 12.1484 15.0563 10.0569 16.1774 7.54986C16.5464 6.75043 16.7416 5.88056 16.75 4.99866C16.7512 4.40061 16.6341 3.80835 16.4054 3.25664C16.1768 2.70494 15.8413 2.20491 15.4186 1.78592C14.9959 1.36694 14.4946 1.03744 13.944 0.816775C13.3934 0.596111 12.8047 0.488729 12.2125 0.500935C11.259 0.502337 10.3255 0.774897 9.5189 1.28678C9.50178 1.29764 9.48472 1.30861 9.46772 1.31969C9.10885 1.55707 8.7838 1.84192 8.5 2.16676C8.2182 1.84047 7.89278 1.55538 7.5331 1.31969C7.52966 1.31744 7.52621 1.31521 7.52276 1.31297C6.70655 0.784305 5.75742 0.502482 4.7875 0.500935C4.19526 0.488729 3.60657 0.596111 3.05601 0.816775C2.50544 1.03744 2.00409 1.36694 1.5814 1.78592C1.15871 2.20491 0.823197 2.70494 0.594564 3.25664C0.365932 3.80835 0.248787 4.40061 0.250009 4.99866C0.259084 5.87988 0.454609 6.74777 0.822559 7.5457C1.94138 10.0475 4.47162 12.1363 6.70804 13.9825L6.72213 13.9941H6.73038C6.77578 14.0317 6.82101 14.0692 6.86606 14.1065C7.44143 14.5833 7.98593 15.0344 8.47328 15.4695C8.48221 15.4774 8.49111 15.4854 8.5 15.4933L8.50083 15.5ZM7.26209 12.4941H7.27122L7.68762 12.8392C7.73456 12.8782 7.7815 12.917 7.82842 12.9559C8.05493 13.1436 8.2808 13.3307 8.50275 13.5167C8.7701 13.2929 9.04333 13.0679 9.31754 12.8423L9.32276 12.838L9.33047 12.8318C11.6484 10.9216 13.8603 9.05701 14.8081 6.9375L14.8118 6.9294L14.8155 6.92134C15.0945 6.31669 15.2428 5.65829 15.25 4.99022C15.2501 4.59182 15.1717 4.19769 15.0197 3.8309C14.867 3.46249 14.6434 3.12955 14.3626 2.85124C14.0819 2.57296 13.7497 2.35489 13.386 2.20911C13.0222 2.06334 12.6338 1.99257 12.2434 2.00062L12.2291 2.00091L12.2147 2.00093C11.5335 2.00194 10.8659 2.20019 10.2909 2.57362C10.0469 2.73563 9.82466 2.93041 9.62961 3.15367L8.49347 4.45408L7.36478 3.1472C7.17431 2.92666 6.95479 2.73432 6.71271 2.57546C6.13672 2.20092 5.46771 2.00202 4.78511 2.00093L4.77085 2.00091L4.7566 2.00062C4.36616 1.99257 3.97776 2.06334 3.61405 2.20911C3.2503 2.35489 2.91812 2.57296 2.63738 2.85124C2.35661 3.12955 2.13296 3.46249 1.98029 3.8309C1.82837 4.19749 1.74997 4.5914 1.75 4.98959C1.75777 5.65686 1.90624 6.31369 2.18471 6.91757L2.18833 6.92543L2.19187 6.93333C3.08393 8.92808 5.09564 10.6972 7.26209 12.4941Z" fill="#2DE2AB"/>
+                            </svg>
+                            
+                            Save Company
+                            </a>
+
+                            <div class="card">
+                               <img src="imgs/tabler_bulb.svg" alt="" width="30" />
+                               <h5>Keep in mind</h5>
+                               <p>Candidates should only apply to one programme and geography at any one time.</p>
+                            </div>
+                            <h5>Share</h5>
+                            <ul class="socal list-unstyled d-flex">
+                              <li class="me-30"><a href=""><svg width="10" height="20" viewBox="0 0 10 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                               <path fill-rule="evenodd" clip-rule="evenodd" d="M6.13698 19.4929H2.04598V9.99891H0.000976562V6.72591H2.04598V4.76191C2.04598 2.09291 3.20098 0.503906 6.47898 0.503906H9.20898V3.77691H7.50398C6.22598 3.77691 6.14198 4.23491 6.14198 5.08891L6.13698 6.72591H9.22898L8.86698 9.99891H6.13698V19.4929Z" fill="#ADB1D7"></path>
+                               </svg>
+                               </a></li>
+                               <li class="me-30"><a href=""><svg width="22" height="17" viewBox="0 0 22 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path fill-rule="evenodd" clip-rule="evenodd" d="M21.008 2.39598C20.235 2.71798 19.404 2.93298 18.533 3.03098C19.423 2.53098 20.106 1.73898 20.428 0.796977C19.594 1.25898 18.672 1.59498 17.69 1.77698C16.905 0.990977 15.784 0.500977 14.545 0.500977C12.165 0.500977 10.234 2.30998 10.234 4.53998C10.234 4.85698 10.272 5.16598 10.346 5.46098C6.764 5.29198 3.588 3.68398 1.462 1.24098C1.091 1.83798 0.879 2.53098 0.879 3.27198C0.879 4.67198 1.64 5.90998 2.796 6.63398C2.09 6.61198 1.426 6.43098 0.844 6.12798C0.844 6.14598 0.844 6.16098 0.844 6.17998C0.844 8.13698 2.329 9.76898 4.301 10.14C3.94 10.232 3.558 10.28 3.166 10.28C2.888 10.28 2.618 10.256 2.355 10.21C2.903 11.813 4.495 12.982 6.381 13.015C4.906 14.098 3.048 14.743 1.028 14.743C0.68 14.743 0.337 14.724 0 14.687C1.907 15.832 4.173 16.502 6.607 16.502C14.535 16.502 18.87 10.346 18.87 5.00898C18.87 4.83298 18.865 4.65998 18.857 4.48598C19.699 3.91598 20.43 3.20498 21.008 2.39598Z" fill="#ADB1D7"></path>
+                                 </svg>
+                                 
+                                 </a></li>
+                                 <li class="me-30"><a href=""> <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                   <path fill-rule="evenodd" clip-rule="evenodd" d="M18.5117 19.0132H1.48774C0.671742 19.0132 0.0107422 18.4342 0.0107422 17.7202V2.28223C0.0107422 1.56923 0.671742 0.990234 1.48774 0.990234H18.5117C19.3267 0.990234 19.9877 1.56923 19.9877 2.28223V17.7202C19.9877 18.4342 19.3267 19.0132 18.5117 19.0132ZM3.47274 16.0442H6.41474V7.90723H3.47274V16.0442ZM4.96374 3.98523C3.95674 3.98523 3.29974 4.59223 3.29974 5.39123C3.29974 6.17123 3.93774 6.79723 4.92474 6.79723H4.94374C5.96974 6.79723 6.60774 6.17123 6.60774 5.39123C6.58974 4.59223 5.96974 3.98523 4.96374 3.98523ZM17.0227 11.3792C17.0227 8.87923 15.5707 7.71623 13.6357 7.71623C12.0737 7.71623 11.3757 8.50523 10.9847 9.06023V7.90723H8.04274C8.08174 8.67123 8.04274 16.0442 8.04274 16.0442H10.9847V11.5002C10.9847 11.2582 11.0037 11.0142 11.0817 10.8412C11.2937 10.3552 11.7787 9.85223 12.5907 9.85223C13.6557 9.85223 14.0807 10.5982 14.0807 11.6922V16.0442H17.0227V11.3792ZM10.9647 9.08723C10.9707 9.07823 10.9787 9.06923 10.9847 9.06023V9.08723H10.9647Z" fill="#ADB1D7"></path>
+                                   </svg>
+                                   
+                                   
+                                   </a></li>
+                                   <li class="me-30"><a href=""><svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                     <path fill-rule="evenodd" clip-rule="evenodd" d="M6.465 0.066C7.638 0.012 8.012 0 11 0C13.988 0 14.362 0.013 15.534 0.066C16.706 0.119 17.506 0.306 18.206 0.577C18.939 0.854 19.604 1.287 20.154 1.847C20.714 2.396 21.146 3.06 21.422 3.794C21.694 4.494 21.88 5.294 21.934 6.464C21.988 7.639 22 8.013 22 11C22 13.988 21.987 14.362 21.934 15.535C21.881 16.705 21.694 17.505 21.422 18.205C21.146 18.9391 20.7133 19.6042 20.154 20.154C19.604 20.714 18.939 21.146 18.206 21.422C17.506 21.694 16.706 21.88 15.536 21.934C14.362 21.988 13.988 22 11 22C8.012 22 7.638 21.987 6.465 21.934C5.295 21.881 4.495 21.694 3.795 21.422C3.06092 21.146 2.39582 20.7133 1.846 20.154C1.28638 19.6047 0.853315 18.9399 0.577 18.206C0.306 17.506 0.12 16.706 0.066 15.536C0.012 14.361 0 13.987 0 11C0 8.012 0.013 7.638 0.066 6.466C0.119 5.294 0.306 4.494 0.577 3.794C0.853723 3.06008 1.28712 2.39531 1.847 1.846C2.39604 1.2865 3.06047 0.853443 3.794 0.577C4.494 0.306 5.294 0.12 6.464 0.066H6.465ZM15.445 2.046C14.285 1.993 13.937 1.982 11 1.982C8.063 1.982 7.715 1.993 6.555 2.046C5.482 2.095 4.9 2.274 4.512 2.425C3.999 2.625 3.632 2.862 3.247 3.247C2.88205 3.60205 2.60118 4.03428 2.425 4.512C2.274 4.9 2.095 5.482 2.046 6.555C1.993 7.715 1.982 8.063 1.982 11C1.982 13.937 1.993 14.285 2.046 15.445C2.095 16.518 2.274 17.1 2.425 17.488C2.601 17.965 2.882 18.398 3.247 18.753C3.602 19.118 4.035 19.399 4.512 19.575C4.9 19.726 5.482 19.905 6.555 19.954C7.715 20.007 8.062 20.018 11 20.018C13.938 20.018 14.285 20.007 15.445 19.954C16.518 19.905 17.1 19.726 17.488 19.575C18.001 19.375 18.368 19.138 18.753 18.753C19.118 18.398 19.399 17.965 19.575 17.488C19.726 17.1 19.905 16.518 19.954 15.445C20.007 14.285 20.018 13.937 20.018 11C20.018 8.063 20.007 7.715 19.954 6.555C19.905 5.482 19.726 4.9 19.575 4.512C19.375 3.999 19.138 3.632 18.753 3.247C18.3979 2.88207 17.9657 2.60121 17.488 2.425C17.1 2.274 16.518 2.095 15.445 2.046ZM9.595 14.391C10.3797 14.7176 11.2534 14.7617 12.0669 14.5157C12.8805 14.2697 13.5834 13.7489 14.0556 13.0422C14.5278 12.3356 14.7401 11.4869 14.656 10.6411C14.572 9.79534 14.197 9.00497 13.595 8.405C13.2112 8.02148 12.7472 7.72781 12.2363 7.54515C11.7255 7.36248 11.1804 7.29536 10.6405 7.34862C10.1006 7.40187 9.57915 7.57418 9.1138 7.85313C8.64845 8.13208 8.25074 8.51074 7.9493 8.96185C7.64786 9.41296 7.45019 9.92529 7.37052 10.462C7.29084 10.9986 7.33115 11.5463 7.48854 12.0655C7.64593 12.5847 7.91648 13.0626 8.28072 13.4647C8.64496 13.8668 9.09382 14.1832 9.595 14.391ZM7.002 7.002C7.52702 6.47697 8.15032 6.0605 8.8363 5.77636C9.52228 5.49222 10.2575 5.34597 11 5.34597C11.7425 5.34597 12.4777 5.49222 13.1637 5.77636C13.8497 6.0605 14.473 6.47697 14.998 7.002C15.523 7.52702 15.9395 8.15032 16.2236 8.8363C16.5078 9.52228 16.654 10.2575 16.654 11C16.654 11.7425 16.5078 12.4777 16.2236 13.1637C15.9395 13.8497 15.523 14.473 14.998 14.998C13.9377 16.0583 12.4995 16.654 11 16.654C9.50046 16.654 8.06234 16.0583 7.002 14.998C5.94166 13.9377 5.34597 12.4995 5.34597 11C5.34597 9.50046 5.94166 8.06234 7.002 7.002ZM17.908 6.188C18.0381 6.06527 18.1423 5.91768 18.2143 5.75397C18.2863 5.59027 18.3248 5.41377 18.3274 5.23493C18.33 5.05609 18.2967 4.87855 18.2295 4.71281C18.1622 4.54707 18.0624 4.39651 17.936 4.27004C17.8095 4.14357 17.6589 4.04376 17.4932 3.97652C17.3275 3.90928 17.1499 3.87598 16.9711 3.87858C16.7922 3.88119 16.6157 3.91965 16.452 3.9917C16.2883 4.06374 16.1407 4.1679 16.018 4.298C15.7793 4.55103 15.6486 4.88712 15.6537 5.23493C15.6588 5.58274 15.7992 5.91488 16.0452 6.16084C16.2911 6.40681 16.6233 6.54723 16.9711 6.5523C17.3189 6.55737 17.655 6.42669 17.908 6.188Z" fill="#ADB1D7"></path>
+                                     </svg>
+                                     
+                                     </a></li>
+                                     <li class="me-30"><a href="">
+                                     <svg width="20" height="25" viewBox="0 0 20 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                       <path d="M5.55493 3.74529V17.0764C5.55493 17.6657 5.78902 18.2308 6.2057 18.6475C6.62238 19.0642 7.18751 19.2983 7.77678 19.2983H16.6642C17.2535 19.2983 17.8186 19.0642 18.2353 18.6475C18.652 18.2308 18.886 17.6657 18.886 17.0764V7.34691C18.886 7.05092 18.8268 6.75791 18.712 6.48511C18.5971 6.2123 18.4289 5.96519 18.2173 5.75829L14.5345 2.15667C14.1195 1.7508 13.562 1.52351 12.9815 1.52344H7.77678C7.18751 1.52344 6.62238 1.75752 6.2057 2.1742C5.78902 2.59088 5.55493 3.15602 5.55493 3.74529V3.74529Z" stroke="#ADB1D7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                                       <path d="M14.442 19.2983V21.5202C14.442 22.1094 14.2079 22.6746 13.7912 23.0913C13.3745 23.5079 12.8094 23.742 12.2201 23.742H3.33269C2.74342 23.742 2.17828 23.5079 1.76161 23.0913C1.34493 22.6746 1.11084 22.1094 1.11084 21.5202V9.29998C1.11084 8.71071 1.34493 8.14557 1.76161 7.72889C2.17828 7.31221 2.74342 7.07813 3.33269 7.07812H5.55454" stroke="#ADB1D7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                                       </svg>
+                                       </a>
+                                       </li>
+                                       
+                            </ul>
+                     </div>
+                  </div>
+               </div>
+              
+            </div>
+            
+         </div>
+      </section>
+      <!-- end of job  -->
+      <section>
+      </section>
+      <!-- end header -->
+      <!-- job and  -->
+      <section class="py-5 bg-light">
+         <div class="container">
+            <div class="job_row row">
+               <div class="job-row-col-9 col-md-9">
+                  <div class="job-filter-header">
+                     <h4 class="mb-0">Similar jobs you may be interested in</h4>
+                     <div class="text-end">
+                        <a href="" class="f-15 d-flex align-items-center"><svg width="20" style="margin-right: 5px;" height="23" viewBox="0 0 20 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path d="M19.5303 14.4697L17.5 12.4395V9.75C17.4977 7.89138 16.8063 6.09964 15.5595 4.72124C14.3127 3.34284 12.5991 2.4757 10.75 2.2875V0.75H9.25V2.2875C7.40093 2.4757 5.68732 3.34284 4.44053 4.72124C3.19373 6.09964 2.50233 7.89138 2.5 9.75V12.4395L0.46975 14.4697C0.329088 14.6104 0.250042 14.8011 0.25 15V17.25C0.25 17.4489 0.329018 17.6397 0.46967 17.7803C0.610322 17.921 0.801088 18 1 18H6.25V18.5828C6.23369 19.5342 6.56905 20.4583 7.19184 21.1778C7.81462 21.8973 8.68102 22.3617 9.625 22.482C10.1464 22.5337 10.6728 22.4757 11.1704 22.3117C11.6681 22.1478 12.1259 21.8815 12.5144 21.53C12.9029 21.1785 13.2136 20.7495 13.4264 20.2707C13.6392 19.792 13.7494 19.2739 13.75 18.75V18H19C19.1989 18 19.3897 17.921 19.5303 17.7803C19.671 17.6397 19.75 17.4489 19.75 17.25V15C19.75 14.8011 19.6709 14.6104 19.5303 14.4697ZM12.25 18.75C12.25 19.3467 12.0129 19.919 11.591 20.341C11.169 20.7629 10.5967 21 10 21C9.40326 21 8.83097 20.7629 8.40901 20.341C7.98705 19.919 7.75 19.3467 7.75 18.75V18H12.25V18.75ZM18.25 16.5H1.75V15.3105L3.78025 13.2803C3.92091 13.1396 3.99996 12.9489 4 12.75V9.75C4 8.1587 4.63214 6.63258 5.75736 5.50736C6.88258 4.38214 8.4087 3.75 10 3.75C11.5913 3.75 13.1174 4.38214 14.2426 5.50736C15.3679 6.63258 16 8.1587 16 9.75V12.75C16 12.9489 16.0791 13.1396 16.2197 13.2803L18.25 15.3105V16.5Z" fill="#3E55F9"/>
+                          </svg>
+                           Get alerts for similar jobs</a>
+                     </div>
+                  </div>
+                  <div class="job-filter-list">
+                     <div class="job-card card">
+                        <div class="job-logo">
+                           <img src="imgs/g-logo.svg" class="img-fluid" alt=""/>
+                        </div>
+                        <div class="job-list-body">
+                           <a href="job-details.html">
+                              <h4>College Intern - Mechanical Engineer (6 Months)</h4>
+                           </a>
+                           <ul class="list-unstyled">
+                              <li><img src="imgs/building-house.svg" alt=""/>Log 9 Materials</li>
+                              <li><img src="imgs/Internship-job.svg" alt=""/>Internship</li>
+                              <li><img src="imgs/location-icon.svg" alt=""/>London</li>
+                              <li><img src="imgs/view-icon.svg" alt=""/>20 Views</li>
+                           </ul>
+                        </div>
+                        <div class="right-btn-list">
+                           <ul class="list-unstyled">
+                              <li><img src="imgs/share.svg" alt=""></li>
+                              <li><img src="imgs/save.svg" alt=""></li>
+                           </ul>
+                        </div>
+                     </div>
+                     <div class="job-card card">
+                        <div class="job-logo">
+                           <img src="imgs/g-logo.svg" class="img-fluid" alt=""/>
+                        </div>
+                        <div class="job-list-body">
+                           <a href="job-details.html">
+                              <h4>College Intern - Mechanical Engineer (6 Months)</h4>
+                           </a>
+                           <ul class="list-unstyled">
+                              <li><img src="imgs/building-house.svg" alt=""/>Log 9 Materials</li>
+                              <li><img src="imgs/Internship-job.svg" alt=""/>Internship</li>
+                              <li><img src="imgs/location-icon.svg" alt=""/>London</li>
+                              <li><img src="imgs/view-icon.svg" alt=""/>20 Views</li>
+                           </ul>
+                        </div>
+                        <div class="right-btn-list">
+                           <ul class="list-unstyled">
+                              <li><img src="imgs/share.svg" alt=""></li>
+                              <li><img src="imgs/save.svg" alt=""></li>
+                           </ul>
+                        </div>
+                     </div>
+                     <div class="job-card card">
+                        <div class="job-logo">
+                           <img src="imgs/g-logo.svg" class="img-fluid" alt=""/>
+                        </div>
+                        <div class="job-list-body">
+                           <a href="job-details.html">
+                              <h4>College Intern - Mechanical Engineer (6 Months)</h4>
+                           </a>
+                           <ul class="list-unstyled">
+                              <li><img src="imgs/building-house.svg" alt=""/>Log 9 Materials</li>
+                              <li><img src="imgs/Internship-job.svg" alt=""/>Internship</li>
+                              <li><img src="imgs/location-icon.svg" alt=""/>London</li>
+                              <li><img src="imgs/view-icon.svg" alt=""/>20 Views</li>
+                           </ul>
+                        </div>
+                        <div class="right-btn-list">
+                           <ul class="list-unstyled">
+                              <li><img src="imgs/share.svg" alt=""></li>
+                              <li><img src="imgs/save.svg" alt=""></li>
+                           </ul>
+                        </div>
+                     </div>
+                    
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- end of FILTER JOBS -->
+        <!-- footer -->
+   <div class="footer" style="background-image: url(imgs/footer-background.svg);">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 col-lg-4">
+            <a href="index.html" class="logo"><img class="img-fluid" alt="" src="imgs/logo.svg"></a>
+            <h3 class="mb-0">CONTACT US</h3>
+            <a href="">hello@studentcircus.com</a>
+            <ul class="list-unstyled socal">
+              <li>
+                <a href=""><svg width="10" height="20" viewBox="0 0 10 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path fill-rule="evenodd" clip-rule="evenodd"
+                      d="M6.13698 19.3796H2.04598V9.88562H0.000976562V6.61263H2.04598V4.64862C2.04598 1.97962 3.20098 0.390625 6.47898 0.390625H9.20898V3.66363H7.50398C6.22598 3.66363 6.14198 4.12162 6.14198 4.97563L6.13698 6.61263H9.22898L8.86698 9.88562H6.13698V19.3796Z"
+                      fill="#ADB1D7" />
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a href=""><svg width="22" height="17" viewBox="0 0 22 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path fill-rule="evenodd" clip-rule="evenodd"
+                      d="M21.008 2.28367C20.235 2.60567 19.404 2.82067 18.533 2.91867C19.423 2.41867 20.106 1.62667 20.428 0.684672C19.594 1.14667 18.672 1.48267 17.69 1.66467C16.905 0.878672 15.784 0.388672 14.545 0.388672C12.165 0.388672 10.234 2.19767 10.234 4.42767C10.234 4.74467 10.272 5.05367 10.346 5.34867C6.764 5.17967 3.588 3.57167 1.462 1.12867C1.091 1.72567 0.879 2.41867 0.879 3.15967C0.879 4.55967 1.64 5.79767 2.796 6.52167C2.09 6.49967 1.426 6.31867 0.844 6.01567C0.844 6.03367 0.844 6.04867 0.844 6.06767C0.844 8.02467 2.329 9.65667 4.301 10.0277C3.94 10.1197 3.558 10.1677 3.166 10.1677C2.888 10.1677 2.618 10.1437 2.355 10.0977C2.903 11.7007 4.495 12.8697 6.381 12.9027C4.906 13.9857 3.048 14.6307 1.028 14.6307C0.68 14.6307 0.337 14.6117 0 14.5747C1.907 15.7197 4.173 16.3897 6.607 16.3897C14.535 16.3897 18.87 10.2337 18.87 4.89667C18.87 4.72067 18.865 4.54767 18.857 4.37367C19.699 3.80367 20.43 3.09267 21.008 2.28367Z"
+                      fill="#ADB1D7" />
+                  </svg>
+  
+                </a>
+              </li>
+              <li>
+                <a href=""><svg width="20" height="21" viewBox="0 0 20 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path fill-rule="evenodd" clip-rule="evenodd"
+                      d="M18.5117 19.9H1.48774C0.671742 19.9 0.0107422 19.321 0.0107422 18.607V3.16895C0.0107422 2.45595 0.671742 1.87695 1.48774 1.87695H18.5117C19.3267 1.87695 19.9877 2.45595 19.9877 3.16895V18.607C19.9877 19.321 19.3267 19.9 18.5117 19.9ZM3.47274 16.931H6.41474V8.79395H3.47274V16.931ZM4.96374 4.87195C3.95674 4.87195 3.29974 5.47895 3.29974 6.27795C3.29974 7.05795 3.93774 7.68395 4.92474 7.68395H4.94374C5.96974 7.68395 6.60774 7.05795 6.60774 6.27795C6.58974 5.47895 5.96974 4.87195 4.96374 4.87195ZM17.0227 12.266C17.0227 9.76595 15.5707 8.60295 13.6357 8.60295C12.0737 8.60295 11.3757 9.39195 10.9847 9.94695V8.79395H8.04274C8.08174 9.55795 8.04274 16.931 8.04274 16.931H10.9847V12.387C10.9847 12.145 11.0037 11.901 11.0817 11.728C11.2937 11.242 11.7787 10.739 12.5907 10.739C13.6557 10.739 14.0807 11.485 14.0807 12.579V16.931H17.0227V12.266ZM10.9647 9.97395C10.9707 9.96495 10.9787 9.95595 10.9847 9.94695V9.97395H10.9647Z"
+                      fill="#ADB1D7" />
+                  </svg>
+  
+                </a>
+              </li>
+              <li>
+                <a href=""><svg width="22" height="23" viewBox="0 0 22 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path fill-rule="evenodd" clip-rule="evenodd"
+                      d="M6.465 0.952719C7.638 0.898719 8.012 0.886719 11 0.886719C13.988 0.886719 14.362 0.899719 15.534 0.952719C16.706 1.00572 17.506 1.19272 18.206 1.46372C18.939 1.74072 19.604 2.17372 20.154 2.73372C20.714 3.28272 21.146 3.94672 21.422 4.68072C21.694 5.38072 21.88 6.18072 21.934 7.35072C21.988 8.52572 22 8.89972 22 11.8867C22 14.8747 21.987 15.2487 21.934 16.4217C21.881 17.5917 21.694 18.3917 21.422 19.0917C21.146 19.8258 20.7133 20.4909 20.154 21.0407C19.604 21.6007 18.939 22.0327 18.206 22.3087C17.506 22.5807 16.706 22.7667 15.536 22.8207C14.362 22.8747 13.988 22.8867 11 22.8867C8.012 22.8867 7.638 22.8737 6.465 22.8207C5.295 22.7677 4.495 22.5807 3.795 22.3087C3.06092 22.0327 2.39582 21.6 1.846 21.0407C1.28638 20.4914 0.853315 19.8266 0.577 19.0927C0.306 18.3927 0.12 17.5927 0.066 16.4227C0.012 15.2477 0 14.8737 0 11.8867C0 8.89872 0.013 8.52472 0.066 7.35272C0.119 6.18072 0.306 5.38072 0.577 4.68072C0.853723 3.9468 1.28712 3.28203 1.847 2.73272C2.39604 2.17322 3.06047 1.74016 3.794 1.46372C4.494 1.19272 5.294 1.00672 6.464 0.952719H6.465ZM15.445 2.93272C14.285 2.87972 13.937 2.86872 11 2.86872C8.063 2.86872 7.715 2.87972 6.555 2.93272C5.482 2.98172 4.9 3.16072 4.512 3.31172C3.999 3.51172 3.632 3.74872 3.247 4.13372C2.88205 4.48877 2.60118 4.921 2.425 5.39872C2.274 5.78672 2.095 6.36872 2.046 7.44172C1.993 8.60172 1.982 8.94972 1.982 11.8867C1.982 14.8237 1.993 15.1717 2.046 16.3317C2.095 17.4047 2.274 17.9867 2.425 18.3747C2.601 18.8517 2.882 19.2847 3.247 19.6397C3.602 20.0047 4.035 20.2857 4.512 20.4617C4.9 20.6127 5.482 20.7917 6.555 20.8407C7.715 20.8937 8.062 20.9047 11 20.9047C13.938 20.9047 14.285 20.8937 15.445 20.8407C16.518 20.7917 17.1 20.6127 17.488 20.4617C18.001 20.2617 18.368 20.0247 18.753 19.6397C19.118 19.2847 19.399 18.8517 19.575 18.3747C19.726 17.9867 19.905 17.4047 19.954 16.3317C20.007 15.1717 20.018 14.8237 20.018 11.8867C20.018 8.94972 20.007 8.60172 19.954 7.44172C19.905 6.36872 19.726 5.78672 19.575 5.39872C19.375 4.88572 19.138 4.51872 18.753 4.13372C18.3979 3.76879 17.9657 3.48793 17.488 3.31172C17.1 3.16072 16.518 2.98172 15.445 2.93272ZM9.595 15.2777C10.3797 15.6044 11.2534 15.6484 12.0669 15.4024C12.8805 15.1564 13.5834 14.6356 14.0556 13.929C14.5278 13.2223 14.7401 12.3736 14.656 11.5278C14.572 10.6821 14.197 9.89169 13.595 9.29172C13.2112 8.9082 12.7472 8.61453 12.2363 8.43187C11.7255 8.2492 11.1804 8.18208 10.6405 8.23533C10.1006 8.28859 9.57915 8.4609 9.1138 8.73985C8.64845 9.0188 8.25074 9.39746 7.9493 9.84857C7.64786 10.2997 7.45019 10.812 7.37052 11.3487C7.29084 11.8854 7.33115 12.433 7.48854 12.9522C7.64593 13.4715 7.91648 13.9493 8.28072 14.3514C8.64496 14.7536 9.09382 15.0699 9.595 15.2777ZM7.002 7.88872C7.52702 7.36369 8.15032 6.94722 8.8363 6.66308C9.52228 6.37894 10.2575 6.23269 11 6.23269C11.7425 6.23269 12.4777 6.37894 13.1637 6.66308C13.8497 6.94722 14.473 7.36369 14.998 7.88872C15.523 8.41374 15.9395 9.03704 16.2236 9.72302C16.5078 10.409 16.654 11.1442 16.654 11.8867C16.654 12.6292 16.5078 13.3644 16.2236 14.0504C15.9395 14.7364 15.523 15.3597 14.998 15.8847C13.9377 16.9451 12.4995 17.5407 11 17.5407C9.50046 17.5407 8.06234 16.9451 7.002 15.8847C5.94166 14.8244 5.34597 13.3863 5.34597 11.8867C5.34597 10.3872 5.94166 8.94905 7.002 7.88872ZM17.908 7.07472C18.0381 6.95199 18.1423 6.8044 18.2143 6.64069C18.2863 6.47699 18.3248 6.30049 18.3274 6.12165C18.33 5.94281 18.2967 5.76527 18.2295 5.59953C18.1622 5.43379 18.0624 5.28323 17.936 5.15676C17.8095 5.03029 17.6589 4.93048 17.4932 4.86324C17.3275 4.796 17.1499 4.76269 16.9711 4.7653C16.7922 4.76791 16.6157 4.80637 16.452 4.87842C16.2883 4.95046 16.1407 5.05461 16.018 5.18472C15.7793 5.43775 15.6486 5.77384 15.6537 6.12165C15.6588 6.46946 15.7992 6.8016 16.0452 7.04756C16.2911 7.29353 16.6233 7.43395 16.9711 7.43902C17.3189 7.44409 17.655 7.31341 17.908 7.07472Z"
+                      fill="#ADB1D7" />
+                  </svg>
+  
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-8 col-lg-8">
+            <div class="row">
+              <div class="col-md-4">
+                <h3 class="mb-4">COMPANY</h3>
+  
+                <ul class="nav">
+                  <li>
+                    <a href="about.html" class="nav-link">About</a>
+                  </li>
+                  <li>
+                    <a href="career-student-circus.html" class="nav-link">Career</a>
+                  </li>
+                  <li>
+                    <a href="Student-Success-stories.html" class="nav-link">Student Success Stories</a>
+                  </li>
+                  <li>
+                    <a href="Universities-case-study.html" class="nav-link">Universities case study</a>
+                  </li>
+  
+                </ul>
+              </div>
+              <div class="col-md-4">
+                <h3 class="mb-4">RESOURCES</h3>
+  
+                <ul class="nav">
+                  <li>
+                    <a href="Immigration-Guide-for-UK.html" class="nav-link">Immigiration Guides</a>
+                  </li>
+                  <li>
+                    <a href="country-guides.html" class="nav-link">Country Guides</a>
+                  </li>
+                  <li>
+                    <a href="dashboard/create_CV.html" class="nav-link">CV Builder</a>
+                  </li>
+                  <li>
+                    <a href="blog.html" class="nav-link">Blogs</a>
+                  </li>
+  
+                </ul>
+              </div>
+              <div class="col-md-4">
+                <h3 class="mb-4">Connect and support</h3>
+  
+                <ul class="nav">
+                  <li>
+                    <a href="faq.html" class="nav-link">FAQ’s & support center</a>
+                  </li>
+                  <li>
+                    <a href="Contact.html" class="nav-link">Get in Touch</a>
+                  </li>
+                  <li>
+                    <a href="partner-with-us.html" class="nav-link">Partner with us</a>
+                  </li>
+                  <li>
+                    <a href="recruit-talent.html" class="nav-link">Recruit Talent</a>
+                  </li>
+  
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="copy_right">
+          <p>Copyright © 2021 Student Circus. All right reserved <a href="privacy-policy.html" class="copy_right_links ms-4">Privacy Policy</a></p> 
+        </div>
+      </div>
+    </div>
+      <script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+      <script src="js/jquery.min.js"></script>
+      <script src="assets/slick/slick.min.js"></script>
+      <script src="js/custom.js"></script>
+   </body>
+</html>

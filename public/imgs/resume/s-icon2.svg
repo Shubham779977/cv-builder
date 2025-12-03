@@ -1,0 +1,7 @@
+<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.6115 5.98763H13V4H11.2183C8.91269 4.07442 8.4409 5.31655 8.38852 6.63342V8H7V9.98763H8.38852V16H10.8778V9.98763H12.6595L13 8H10.8774V6.7826C10.8774 6.33541 11.1655 5.98763 11.6115 5.98763Z" fill="#545B73"/>
+<mask id="path-2-inside-1" fill="white">
+<rect width="19.5052" height="19.5052" rx="1"/>
+</mask>
+<rect width="19.5052" height="19.5052" rx="1" stroke="#545B73" stroke-width="3.6" mask="url(#path-2-inside-1)"/>
+</svg>

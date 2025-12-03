@@ -1,0 +1,227 @@
+/* Resume Layout */
+/* .editor-wrapper {
+  padding: 40px 0;
+  background: #fafbfd;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+} */
+
+/* .a4-editor-bg {
+  width: 1069px;
+  min-height: 1123px;
+  max-width: 1069px;
+  background-image: url('/front/imgs/editor-imgs/cveditor-bgimage.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  box-shadow: 0 6px 40px rgba(0,0,0,0.16);
+  position: relative;
+  padding: 32px;
+  margin: 0 auto;
+  border-radius: 10px;
+} */
+
+
+.resume-table {
+    width: 900px;
+    /* background-color: #fff; */
+    margin: 0 auto;
+}
+.resume-table > tbody {
+    padding: 29px 28px;
+    /* background-image: url(assets/images/top-border-img.png); */
+    background-size: contain;
+    background-position: bottom;
+    background-repeat: no-repeat;
+}
+.resume-table td.table-wrapper {
+    padding: 29px 28px;
+    /* background-image: url(assets/images/top-border-img.png); */
+    background-size: contain;
+    background-position: top;
+    background-repeat: no-repeat;
+}
+ 
+/* Personal Info */
+.personal-header {
+    text-align: center;
+    padding: 20px 0;
+}
+.personal-header h6 {
+    font-size: 33px;
+    color: #21242C;
+}
+.personal-header p {
+    width: 381px;
+    margin: 0 auto;
+    font-size: 12px;
+}
+.personal-header a {
+    color: #21242C;
+}
+ 
+/* Section Titles */
+.section-title {
+    font-size: 33px;
+    color: #717378;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+ 
+/* Experience & Education Entries */
+.entry-title {
+    font-size: 15px;
+    width: 361px;
+    font-weight: 600;
+    color: #171717;
+}
+.entry-subtitle {
+    font-size: 15px;
+    width: 361px;
+    font-weight: 700;
+    color: #545B73;
+}
+.entry-ul {
+    font-size: 14px;
+    padding-left: 15px;
+    margin-top: 15px;
+    font-weight: 700;
+    color: #717378;
+}
+.entry-ul li {
+    list-style: disc;
+    margin-bottom: 3px;
+}
+.entry-ul li:last-child {
+    margin-bottom: 5px;
+}
+ 
+/* Date Info */
+.date-info h6,
+.date-info span {
+    color: #717378;
+    font-size: 13px;
+    text-transform: uppercase;
+    margin-bottom: 0;
+}
+ 
+/* Skills Section */
+.skill-label {
+    font-size: 14px;
+    color: #545B73;
+    margin-top: 20px;
+}
+.skill-list {
+    /* display: flex; */
+    align-content: center;
+    font-size: 14px;
+    color: #545B73;
+    font-weight: 700;
+    padding-left: 19px;
+    width: 100%;
+}
+/* .skill-list li {
+    width: 20%;
+    list-style: disc;
+} */
+ 
+/* References */
+.references-list {
+    display: flex;
+    align-content: center;
+    font-size: 14px;
+    color: #545B73;
+    font-weight: 700;
+    padding-left: 19px;
+}
+.references-list li {
+    width: 50%;
+    list-style: disc;
+    font-size: 14px;
+}
+.references-list p {
+    width: 292px;
+    font-weight: 600;
+}
+.references-list a {
+    color: #545B73;
+}
+
+.editable[contenteditable="true"] {
+  /* background-color: #989292; */
+  border-radius: 4px;
+  padding: 2px 4px;
+  transition: background-color 0.3s ease;
+}
+
+/* .editable[contenteditable="true"]:hover {
+  background-color: #eaeaea;
+} */
+
+@font-face {
+  font-family: 'ResumeIcons';
+  src: url('/path/to/resumeicons.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.resume-icon-42-free-call-phone:before {
+  font-family: 'ResumeIcons';  /* <- very important! */
+  content: "E";
+  /* optional: font-style, font-weight */
+}
+
+tr.cv-child-row:hover {
+  outline: 2px solid #6684d7;
+}
+
+/* CV area (greyed out by default) */
+.cv-editor-grey {
+  filter: grayscale(1);
+  background-color: rgba(80, 77, 98, .2) !important;
+  color: #ddd !important;
+  transition: background 0.2s, color 0.2s;
+}
+
+/* Selected tr (white & color restore) */
+.selected-row {
+  background: #fff !important;
+  color: #222 !important;
+  filter: grayscale(0) !important;
+  transition: background 0.2s, color 0.2s;
+  outline: 2px solid #3153af; /* Optional: border for highlight */
+  border-radius: 2px;
+}
+
+/* Default: editor mode */
+.editor-dates { display: block; }
+.preview-dates { display: none; }
+
+/* Dashboard/print/preview mode: Add class or body id */
+body.dashboard-mode .editor-dates,
+.cv-dashboard .editor-dates {
+  display: none !important;
+}
+body.dashboard-mode .preview-dates,
+.cv-dashboard .preview-dates {
+  display: block !important;
+}
+
+/* Default (editor mode) */
+.editor-dates { display: block; }
+.preview-dates { display: none; }
+
+/* When in dashboard mode, HIDE .editor-dates, SHOW .preview-dates */
+.cv-dashboard .editor-dates {
+  display: none !important;
+}
+.cv-dashboard .preview-dates {
+  display: block !important;
+}
+
+
+.editor-wrapper .resume-page table.resume-table {
+    background-color: rgba(62, 62, 62, 0.2);
+}

@@ -1,0 +1,20 @@
+<svg width="1440" height="667" viewBox="0 0 1440 667" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M-219.304 0.696289H1658.3V667H-219.304L-219.304 0.696289Z" fill="#1C233A"/>
+<mask id="mask0" mask-type="alpha" maskUnits="userSpaceOnUse" x="-218" y="2" width="1878" height="665">
+<rect x="-218" y="2" width="1877.61" height="665" fill="#1C233A"/>
+</mask>
+<g mask="url(#mask0)">
+<path opacity="0.15" d="M1657 667H871.849L255.314 2H1657V667Z" fill="url(#paint0_linear)"/>
+<path opacity="0.15" d="M-218 2H567.15L1183.69 667H-218V2Z" fill="url(#paint1_linear)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear" x1="1013.14" y1="536.367" x2="1013.14" y2="179.979" gradientUnits="userSpaceOnUse">
+<stop stop-color="#1C233A"/>
+<stop offset="1" stop-color="#3E55F9"/>
+</linearGradient>
+<linearGradient id="paint1_linear" x1="425.857" y1="132.633" x2="425.857" y2="489.021" gradientUnits="userSpaceOnUse">
+<stop stop-color="#1C233A"/>
+<stop offset="1" stop-color="#3E55F9"/>
+</linearGradient>
+</defs>
+</svg>

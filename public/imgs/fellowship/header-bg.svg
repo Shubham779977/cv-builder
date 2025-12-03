@@ -1,0 +1,28 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 756" width="1440" height="756">
+	<title>header-bg</title>
+	<defs>
+		<clipPath clipPathUnits="userSpaceOnUse" id="cp1">
+			<path d="m0 0h1440v882l-1440-112.9z"/>
+		</clipPath>
+		<linearGradient id="g1" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,-472.684,576.117,0,945.204,708.74)">
+			<stop offset="0" stop-color="#1c233a"/>
+			<stop offset="1" stop-color="#3e55f9"/>
+		</linearGradient>
+		<linearGradient id="g2" x2="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,472.684,-576.117,0,494.796,173.26)">
+			<stop offset="0" stop-color="#1c233a"/>
+			<stop offset="1" stop-color="#3e55f9"/>
+		</linearGradient>
+	</defs>
+	<style>
+		.s0 { fill: #1c233a } 
+		.s1 { opacity: .1;fill: url(#g1) } 
+		.s2 { opacity: .1;fill: url(#g2) } 
+	</style>
+	<path class="s0" d="m0 0h1440v882l-1440-112.9z"/>
+	<g id="Clip-Path" clip-path="url(#cp1)">
+		<g>
+			<path class="s1" d="m1439 882h-602.2l-472.8-882h1075z"/>
+			<path class="s2" d="m1 0h602.2l472.8 882h-1075z"/>
+		</g>
+	</g>
+</svg>

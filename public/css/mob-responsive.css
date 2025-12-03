@@ -1,0 +1,882 @@
+@media (min-width: 1400px) {
+
+}
+
+@media (min-width: 991px) {
+   .new-deshbord .alart-icon:hover .alart-tooltip {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+@media screen and (max-width: 1300px) {
+  
+}
+@media screen and (max-width: 1199px) {
+ 
+}
+
+@media screen and (max-width: 991px) {
+  .achievements-banner.main-banner .title {
+    text-align: left;
+  }
+  .achievements-banner.main-banner .desc {
+    text-align: left;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .achievements-sec {
+    padding: 40px 0;
+  }
+  .achievements-item {
+    padding: 17px;    
+    border-radius: 7px;    
+    margin-bottom: 10px;
+  }
+  .achievements-item .left {
+    max-width: 46px;
+  }
+  .achievements-item .right .desc-deta .title {
+    font-size: 16px;
+    font-weight: 600;
+  }
+  .achievements-item .right .desc-deta .desc {
+    margin-bottom: 6px;
+    font-size: 13px;
+  }
+  .achievements-item .right {
+    padding-left: 12px;  
+  }
+  .achievements-item .right .desc-deta .deta {
+    font-size: 12px;  
+    line-height: 14px;
+  }
+  .achievements-item .right .desc-deta .title {
+    font-size: 15px;    
+  }
+  .achievements-banner.main-banner .title {    
+    text-align: left;
+  } 
+  .achievements-banner.main-banner .desc {
+    text-align: left;
+  }
+  .achievements-banner .breadcrumbs-wrap {  
+    padding: 0;
+    font-weight: 600;
+    font-size: 17px;
+  }
+  .achievements-banner .breadcrumbs-wrap li img {
+    width: 27px;
+  }
+  .center-card .btn-wrap {
+    margin: 8px 0 0;
+  }
+  .center-card .info .center-title {  
+    line-height: 25px;
+  }
+  .center-card .info .desc {  
+    margin-bottom: 4px;
+  }
+  .center-card .info .center-title {
+    font-size: 16px;
+    margin-bottom: 4px;  
+  }
+  .center-card .info .desc {
+    font-size: 14px;
+  }
+  .btn.btnsucas {  
+    font-size: 14px;    
+    padding: 9px 14px;
+  }
+  .center-card .btn-wrap a.btn.btnsucas svg {
+    width: 14px;
+  }
+  .center-card .them-img {
+    width: 140px;
+  }
+  .btn-outline-success {  
+    padding: 7px 14px;
+    font-size: 14px;
+  }
+  .center-card.center-card-3 .them-img {
+    width: 184px;
+  }
+  .center-card {
+    padding: 20px 32px 25px 20px;
+  }
+  .center-card.center-card-4 .info {
+    display: block !important;
+  }
+  .center-card.center-card-4 {  
+    display: flex;      
+  }
+  .center-card.center-card-4 .them-img {
+    margin-right: -31px;
+    width: 160px;
+    margin-left: auto;
+  }
+  .center-card.center-card-4 .info .btn-wrap {
+    margin-top: 13px;
+  }
+  .deshbord-card-job .slick-dots {
+    bottom: 0;
+  }
+  .deshbord-card-job {
+    padding-bottom: 45px;
+  } 
+  .new-deshbord ul.badges-list .badges-item {
+    padding: 0 6px 11px;
+    width: 18.33%;
+
+  }   
+  .new-deshbord .badges h6 img {
+    margin-left: 6px !important;
+    margin-top: 3px;
+    width: 6px;
+  }
+  .profile-tracking {
+    margin-top: 15px;
+  }
+  .profiale-deta-slider {
+    margin-bottom: 0;
+    padding-bottom: 15px;
+  }
+  .profiale-deta-slider {
+    margin-bottom: 0 !important;
+    padding-bottom: 35px;
+  }
+  .profiale-deta-slider .slick-dots {
+    bottom: 0;
+  }
+  .new-deshbord .main-banner {
+    min-height: 230px !important;
+  }
+  .new-deshbord .badges p.desc {
+    font-size: 14px;
+  }
+  .profiale-deta-slider .item {
+    padding: 0 0;
+  }
+  .job-deta-card {
+    padding-right: 0;
+    padding-bottom: 15px;
+    border-bottom: solid 1px #EBECF5;    
+    border-right: 0;
+  }
+  .profiale-deta-slider {
+    margin: 0 0;
+  }
+  .loding-screen {
+    display: none ;
+  }
+  .header.main-header .mob_logo button.btn-con.btn {
+    display: none;
+  }
+  .hiro .title {
+    font-size: 5.8vw;
+    line-height: 7vw;
+    margin-bottom: 4vw;
+  }
+  .hiro .sc-card-form {
+    padding: 12px 17px 20px;
+    max-width: 466px;
+    border-radius: 4px;
+  }
+  .hiro .sc-card-form .form-control {
+    font-size: 2vw;
+    height: 5.5vw;
+    padding: 0;
+    border: none;
+  }
+
+  .hiro .sc-card-form .btn {
+    padding: 11px 15px;
+    font-size: 2.3vw;
+    border-radius: 3px;
+    margin-top: 7px;
+    font-weight: 500;
+  }
+  .hiro .nav-tabs .nav-item .nav-link svg.ms-2 {
+    display: none;
+  }
+
+  .hiro .sc-card-form select.form-control {
+    border-top: solid 1px #ddd;
+    border-radius: 0;
+    margin-top: 8px;
+  }
+
+  .hiro .nav-tabs .nav-link {
+    margin: 0px;
+    font-size: 2.3vw;
+  }
+  .hiro .sc-form .nav-link.active:after {
+    bottom: -16px;
+  }
+  .hiro .nav-tabs .nav-item .nav-link {    
+    font-weight: 500;
+  }
+  .job-logos h6 br {
+    display: none;
+  }
+  .job-logos .logos-client-sc .marquee-sl, .job-logos .logos-universities-sc {
+    padding-top: 11px;
+    padding-bottom: 30px;
+  }
+  .marquee-sl .item {
+    width: 100px;
+  }
+  .marquee-sl .item img {
+    width: 76px;
+    height: 35px;
+  }
+  section.featured-sec-mobile {
+    background-color: #f8f9fa;
+    display: block;
+    padding: 25px 0 30px;
+  }
+  ul.categories-list .categories-card {
+    display: flex;
+    align-items: center;
+    padding: 7px 8px;
+    background-color: #fff;
+    border-radius: 4px;
+  }
+  ul.categories-list li {
+    display: inline-block;
+    margin: 0 4px 8px;
+  }
+  ul.categories-list .categories-card .icon img {
+    width: 18px;
+    margin-right: 6px;
+  }
+  ul.categories-list {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+  }
+  section.bg-light.featured-sec {
+    display: none;
+  }
+  section.skilled-worker {
+    display: none;
+  }
+  .blog-section {
+    padding: 40px 0;
+  }
+
+  .seac-headint-wrap.larg-heading .sec-title {
+    font-size: 18px;
+    line-height: 23px;
+  }  
+  .sl-three-slider .slick-list .item {
+    padding: 0px 7px;
+  }
+  .blog-section .card-title {
+    font-weight: 800;
+    font-size: 12px;
+    line-height: 15px;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+    margin-bottom: 3px;
+    min-height: 46px;
+  }
+  .blog-section .card-footer {
+    font-size: 13px;
+  }
+  .blog-section .card-body {
+    padding-top: 4px;
+  }
+  .seac-headint-wrap .subtitle {
+    display: none;
+  }
+  .blog-section .slick-arrow {
+    height: 40px;
+    width: 40px;
+    background-color: #17171740;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: auto;
+    bottom: 0;
+    z-index: 1;
+    margin: auto 0;
+  }
+  .blog-section .slick-next.slick-arrow {
+    right: 0;
+    left: auto;
+  }
+  .blog-section .item {
+    padding: 0 6px !important;
+  }
+  .blog-section .slick-arrow svg path {
+    stroke: #fff;
+  }
+  .blog-section .arrow-top-right {
+    padding-top: 25px;
+  }
+  .blog-section .seac-heading-wrap {
+    margin-bottom: 0;
+    align-items: center !important;
+  }
+  .faq-section {
+    padding: 20px 0 40px;
+  }
+  .blog-section .card-footer span.text-primary {
+    color: #adb1d7 !important;
+  }
+  .searvic-section.dextop-v {
+    display: none;
+  }
+  .find-jobs-new-mob {
+    display: block;
+  }
+
+  .testimonials-mobile .seac-headint-wrap .subtitle {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 0;
+  }
+  .testimonials-mobile .testimonials_slider .slick-list.draggable {
+    padding: 0 !important;
+  }
+  .testimonials-mobile .testimonials-card-infodeta {
+    padding: 7px;
+  }
+  .testimonials-mobile .testimonials-card-infodeta .btn-link-wrap .btn-link {
+    font-size: 13px;
+  }
+  .testimonials-mobile .testimonials-card-infodeta .btn-link-wrap {
+    margin-top: 0;
+  }
+  .testimonials-mobile .testimonials-card-infodeta .top-deta h5.card-title {
+    font-size: 14px;
+    margin-bottom: 2px;
+  }
+  .testimonials-mobile .testimonials_card {
+    margin-top: 23px;
+  }
+  .testimonials_block_mob {
+    display: block;
+  }
+  .testimonials_block_dextop {
+    display: none;
+  }
+  .featured-sec-mobile ul.categories-list {
+    margin-bottom: 25px;
+  }
+  .featured-sec-mobile .seac-headint-wrap.larg-heading {
+    margin-bottom: 14px;
+  }
+  .find-jobs-new-mob {
+    background-color: #f8f9fa;
+    padding: 20px 0;
+  }
+  .testimonials_block_mob.testimonials-mobile {
+    padding-top: 11px;
+    background-color: #f8f9fa;
+  }
+  .blog-section.blog-home-sec {
+    padding: 30px 0 29px;
+  }   
+  .faq-section.faq-mob  {
+    background-color: #f8f9fa;
+  }
+  .mob-d-none {
+    display: none;
+  }
+  .blog-details {
+    padding: 20px 0 20px;
+  }
+  .blog-details .position-sticky {
+    margin-bottom: 10px;
+  }
+  footer.footer.new-updated-footer {
+    display: none;
+  }
+  .footer-list-wrap-mob {
+    display: block;
+  }
+  .job-details-se {  
+    padding-bottom: 40px;
+  }
+  .hiro .offset-lg-1 {
+    display: none;
+  }
+  .hiro {  
+    padding: 10px 0 24px;
+  }
+  .hiro .offset-lg-1 {
+    display: none;
+  }
+  .service-uni-deta .service-uni-card .desc {
+    display: none;
+  }
+  .service-uni-card .sec-title-deta {
+    font-size: 20px;
+  }
+  .service-uni-card .sub-deta-title {
+    font-size: 14px;
+    line-height: 15px;
+  }
+  .service-uni-deta .card {
+    margin-bottom: 0;
+  }
+  .service-uni-deta {
+    padding: 22px 0 21px;
+  }
+  .universities-seaction {
+    padding: 20px 0 28px;
+  }
+  .partner-with-us {
+    padding: 0 0 30px;
+  } 
+  .university-banner .subtitle {   
+    font-size: 13px;
+  }
+  .hiro .banner-info h1.title {
+    font-size: 26px;
+    line-height: 33px;
+  }
+  .job-logos h6 {
+    font-size: 14px;
+    color: #545B73;
+  }
+  .seac-headint-wrap .sec-title {
+    font-size: 20px;
+    line-height: 28px;
+  }
+  .seac-headint-wrap {
+    margin-bottom: 16px;
+  }
+  .one-stop-solution .card-text {
+    font-size: 13px;
+  }
+  .one-stop-solution .features-img {
+    margin-bottom: 24px;
+  }
+  .home_country_links_card a {
+    display: flex;
+    flex-direction: row-reverse;
+  }
+    .home_country_links_card h4 {
+      padding: 3px 0 2px;
+      background-color: transparent;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      position: relative;
+      width: 297px;
+      text-align: center;      
+      padding-left: 9px;
+    }
+  .home_country_links_card h4:after {
+    position: absolute;
+    left: 0;
+    top: -18px;
+    bottom: 0;
+    right: 12px;
+    background-color: #fff;
+    z-index: 0;
+    content: "";
+    transform: skew(-20deg, 10deg);
+    left: -110px;
+  }
+  .home_country_links_card h4 >* {
+    position: relative;
+    z-index: 1;
+  }
+  .home_country_links_card_img {
+    min-height: 54px;
+  }
+  .home_country_links_card_img img {
+    height: 49px;
+  }
+  .home_country_links_card {
+    overflow: hidden;
+    border: solid 1px #EBECF5;
+  }
+  .countries {
+    padding: 28px 0;
+    background-color: #fff;
+  }
+  .filter-left-box-card.card {
+    display: none;
+  }
+  .hiro.job-setion.job-search-page .title {
+    margin-right: 10px;
+    font-size: 12px;
+  }
+  .recent_search .list-unstyled .unstyled-item .text {
+    padding: 2px 7px;   
+    font-size: 12px;
+    margin-right: 5px;
+  }
+  .job-filter-dextop {
+    display: none;
+  }
+  .job-search-page-wrap .job-setion.job-search-page .recent_search {
+    padding-bottom: 0;
+  }
+  .update-preference {
+    padding: 0 0 50px;
+  }
+  .sbg-light.update-preference .faq-nav {
+    background-color: #fff;
+    box-shadow: none;
+  }
+  .job-section-new .recent_search {
+    padding-bottom: 0;
+  }
+  .job-filter-header h1.job-filter-desc.d-block {
+    color: #3E55F9;
+    font-weight: 700;
+  }
+  ul.job-filter-item-wrap li.job-filter-item-wrap {
+    width: 50%;
+    text-align: center;
+  }
+  ul.job-filter-item-wrap li.job-filter-item-wrap {
+    border-right: solid 1px #e2e2e2;
+    font-size: 15px;
+  }
+  ul.job-filter-item-wrap li.job-filter-item-wrap:last-child {
+    border-right: 0;
+  }
+  .job-filter-mob-wrap .job-card.card .job-logo {
+    margin-left: 0;
+  }
+  .job-filter-mob-wrap .job-card.card .job-list-body {
+    text-align: left;
+  }
+  .job-filter-mob-wrap .job-card.card .job-list-body ul {
+    justify-content: left;
+  }
+  .job-filter-mob-wrap .job-card.card .bottom_section .list-unstyled {;
+    position: absolute;
+    top: 13px;
+    right: 8px;
+  }
+  .job-filter-mob-wrap .job-card.card .bottom_section .list-unstyled li img {
+    width: 13px;
+    height: 13px;
+  }
+  .job-card.card .job-list-body ul li {
+    font-size: 13px;
+  }
+  .job-section-new .hiro .sc-form .nav {
+    display: none;
+  }
+  .job-section-new .recent_search {
+    display: none;
+  }
+  .job-section-new .hiro .sc-card-form .col-sm-4 {
+    width: 27%;
+    border-left: solid 1px #EBECF5;
+    margin-left: 8px;
+  }
+  .job-section-new .hiro .sc-card-form .col-sm-6 {
+    width: 50%;
+  }
+  .job-section-new .hiro .sc-card-form .col-sm-2 {
+    width: 19%;
+    margin-top: 0;
+    text-align: right;
+  }
+  .job-section-new .hiro .sc-card-form .btn {
+    font-size: 0;
+    width: auto;
+    padding: 10px 13px;
+    margin-top: 0;
+  }
+  .sc-card-form .flag-country span {
+    margin-left: 5px;
+    font-size: 12px;
+  }
+  .sc-card-form .flag-country img {
+    width: 16px;
+  }
+  .job-section-new .hiro .sc-card-form {
+    padding: 8px 7px 8px 12px;
+  }
+  .job-section-new .sc-card-form .flag-country {
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+    width: fit-content;
+    margin: 0 auto;
+  }
+  .job-section-new .hiro .sc-card-form .btn img {
+    display: block;
+  }
+  .job-section-new .btn-primary:before {
+    display: none;
+  }
+  .job-search-jobs-wrap {
+    display: block;
+  }
+  .job-section-new .hiro.job-setion.job-search-page {
+    padding-bottom: 25px;
+    padding-top: 25px;
+  }
+  .job-section-new .hiro .sc-card-form .arrow-flag-wrap img.arrow-flag-drop {
+    width: 12px;
+  }
+  .pagination .page-item .page-link {
+    padding: 4px 9px;
+  }
+  .immigration-search-uk .job-search-jobs-wrap {
+    margin-bottom: 19px;
+  }
+  .immigration-search-uk .Search_questions_form .btn.btn-primary {
+    padding: 11px 31px 11px 21px;
+    font-size: 16px;
+  }
+  .immigration-search-uk .Search_questions_form .form-bolg-serach .form-control {
+    height: 47px;
+  }
+  .immigration-search-uk .Search_questions_form  .form-group {
+    width: 100%;
+  }
+  .immigration-search-uk .Search_questions_form .form-bolg-serach {
+    width: 100%;
+  }
+  .hiro.employers-banner {
+    padding: 40px 0 24px;
+   }
+   .immigration-guide-for-uk .search_questions {
+      display: none;
+    }
+    .list_questions_block-new-questions .list_questions_block {
+      display: none;
+    }
+    .immigration-guide-for-uk .questions_block.new-mob-questions {
+      padding-top: 50px;
+    }
+    .congratulations-popup .modal-content {
+      width: 530px;
+    }
+    .seting-sections-inner .sections-items {
+      padding-left: 0;
+      list-style: none;
+    }
+    .downloadable-item .them-img {
+      max-width: 100%;
+    }
+    .immigration-guide-for-uk .questions_block.new-mob-questions .card_questions_block .immigration-faq p.desc {
+      display: none;
+    }
+    .immigration-guide-for-uk .questions_block.new-mob-questions .card_questions_block .immigration-faq {
+      margin-bottom: 0;
+    }
+    .immigration-guide-for-uk .questions_block.new-mob-questions .card_questions_block .accordion.sc-accordion {
+      margin-top: 3px;
+    }
+    .employers-banner .immigration-search-uk {
+      display: block;
+    }
+   .categories-wrap {
+     display: block;
+    }
+    .employers-banner .banner-info {
+      padding-top: 0;
+    }
+    .blog-banner-details .university-banner.blog-banner {
+      padding-bottom: 0;
+    }
+    .login-stu-wrap-account {
+      display: flex;
+    }
+    .login-stu-wrap-account.close {
+      display: none;
+    }
+    .tools-services {
+      display: block;
+    }
+    .testimonials_block_mob.testimonials_block_dextop {
+      display: none;
+    }
+    .testimonials_text_slider .user-header {     
+      display: block;
+    }
+    .testimonials_text_slider .user-img {
+      margin-bottom: 12px;
+    }
+    .testimonials_text_slider .user-name h6 {
+      font-weight: 700;
+    }
+    .partner-with-us-mobe {
+      display: block;
+    }  
+    .partner-with-dextop {
+      display: none;
+    }
+    .tools-services .arrow_round_st .slick-arrow.slick-prev {
+      left: -10px;
+    }
+    .tools-services .arrow_round_st .slick-arrow.slick-next {     
+      right: -10px;      
+    }
+    .blog-details ol {
+      font-size: 14px;
+      margin-bottom: 15px !important;
+    }
+    .mr-deta-wrap {
+      border-radius: 4px;
+    }
+    p {
+      font-size: 14px;
+    }
+    .testimonial-section .testimonials_text_slider {
+      padding-top: 10px;
+    }
+    .blog-section.stye-2 .right-btns-slider .slick-arrow.slick-prev {
+      right: 24px;
+      left: -9px !important;
+    }
+    .blog-section.stye-2 .slick-next.slick-arrow {
+      right: -10px;      
+    }
+    .blog-section.stye-2 {
+      padding: 13px 0 0;
+    }
+    .secured_baner .banner {      
+      text-align: left;
+    }
+    .secured_baner .banner .right {
+      text-align: left !important;
+    }
+  }
+
+@media screen and (max-width: 575px) {
+  .hiro .nav-tabs .nav-item .nav-link {
+    padding: 0px 6px;
+    text-transform: capitalize;
+    font-weight: 600;
+  }
+  .new-deshbord .alart-tooltip:after {
+    left: 0 !important;
+    right: -41px !important;
+  }
+  .new-deshbord .alart-tooltip {
+    left: -110px !important;
+    bottom: -96px !important;
+  }
+  .new-deshbord ul.badges-list .badges-item {
+    padding: 0 6px 11px;
+    width: 19.33%;
+  }
+
+}
+
+@media screen and (max-width: 489px) {
+  .hiro .title {
+    font-size: 7.3vw;
+    line-height: 9vw;
+    margin-bottom: 4vw;
+  }
+  .hiro .nav-tabs .nav-link {
+    margin: 0px;
+    font-size: 3.3vw;
+  }
+  .hiro .sc-card-form .form-control {
+    font-size: 3.3vw;
+    height: 7.5vw;
+    padding: 0;
+  }
+  .hiro .nav-tabs .nav-item .nav-link {
+    padding: 0px 6px;
+  }
+  .hiro .nav-tabs {
+    border-bottom: none;
+    margin-bottom: 14px;
+  }
+  .hiro .info {
+    padding: 10px 0 30px;
+  }
+  .hiro .sc-card-form .btn {
+    font-size: 3.3vw;
+  }
+  .testimonials-mobile .testimonials_slider .item {
+    margin-right: 6px;
+  }
+  .testimonials-mobile .testimonials_card .arrow-dots {  
+    margin: 10px auto 3px;
+  }
+  .testimonials-mobile .testimonials-card-infodeta {
+    padding: 0 7px 7px;
+  }
+  .find-jobs-new-item {
+    padding: 14px 100px 12px 12px;   
+    border-radius: 10px;
+    margin-bottom: 10px;
+  }
+  .find-jobs-new-item .find-jobs-desc {
+    margin-bottom: 9px;
+  }
+  .new-deshbord ul.badges-list .badges-item {
+    width: 33.33%;
+  }
+  .australia-wrap .slick-dots li {
+    width: 5px;
+  }
+  .slider_style .slick-slide {
+    padding: 6px;
+  }
+  .room_num {
+    font-size: 39px;
+    line-height: 29px;
+  }
+  .slider_style .slick-slide h5 {
+    font-size: 13px;
+    line-height: 18px;
+  }
+  .slider_style .sub_title {
+    font-size: 13px;
+  }
+  .slider_style .slick-slide {
+    min-height: 148px;
+  }
+
+  .multi_slid .slick-list {
+    padding-right: 25px;
+  }
+  .right_shadow .card_header h4 {
+    margin-bottom: 12px;
+    font-size: 15px;
+  }
+  .card_bx {
+    border-radius: 6px;
+    padding: 17px;
+  }
+  .slider_style .slick-slide ul li {
+    margin-right: 7px;
+    font-size: 13px;
+  }
+  .slider_style .slick-slide p {
+    font-size: 15px;
+    line-height: 23px;
+    margin-bottom: 6px;
+  }
+  .new-deshbord .alart-tooltip {
+    left: -57px !important;
+    bottom: -8px !important;
+  }
+  .profiale-deta-slider {
+    padding-bottom: 5px;
+  }
+  .found-jobs-card {
+    min-height: 148px;
+  }
+  .deshbord-card.card_bx {
+    border-radius: 5px;
+  }
+}

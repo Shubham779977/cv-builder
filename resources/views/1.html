@@ -1,0 +1,791 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="assets/css/slick-theme.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/slick.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/animate.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/new_style.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/style_cih-2.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/developer.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/style-8.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/responsive.css">
+    <title>Career companion for International students</title>
+    <style>
+      .cv-sec-title-main {
+        font-size: 25px; 
+        color: #1C233A;
+        letter-spacing: 0; 
+        line-height: 26px;
+        margin-top: 0; 
+        margin-bottom: 5px;
+      }
+      .cv-main-user-sub {
+        font-size: 16px;
+        letter-spacing: 0;
+        line-height: 10px;
+      }
+      ul.sec-cv-level-list li.sec-cv-level span.sec-cv-level-number {
+        text-decoration: underline;
+      }
+      .cv-contact {
+        margin-top: 10px;
+      }
+      .cv-contact {
+        font-size: 13px;
+      }
+      ul.sec-cv-level-list li.sec-cv-level {
+          font-size: 12px;
+          margin-bottom: 5px;
+          color: #545B73;
+          font-weight: 600;
+      }
+      .cv-contact .item {
+        display: inline-block;
+        font-weight: 600;
+      }
+      .cv-contact .item .link-ur {
+        color: #000;
+        font-weight: 200;
+      }
+      .uk-grad-job-resume-wrap {
+        max-width: 550px;
+        background-color: #fff;
+        margin: 0 auto; 
+        padding: 29px 28px;
+      }
+      .uk-cv-resume-wrap .cv-main-user-sub {
+        font-size: 14px;
+        color: #545B73;
+        letter-spacing: 0;
+        line-height: 10px;
+      }
+      .sec-title {
+        font-size: 14px;
+        line-height: 22px;
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+      .uk-1-sec-wrap .sec-card-left , .uk-1-sec-wrap .sec-card-right  {
+        padding-top: 24px;
+      }
+      .shocial-icone-wrap-cv .shocial-icone {
+        background-size: 10px; 
+        background-repeat: no-repeat; 
+        background-position: left top 3px; 
+        margin-bottom: 0; 
+        font-weight: 600;  
+        font-size: 9px; 
+        padding-left: 19px; 
+        margin-bottom: 6px; 
+      }
+      .shocial-icone-wrap-cv .shocial-icone a {
+        color: #545B73;
+      }
+      .uk-grad-job-resume-wrap .shocial-icone-wrap-cv .sec-cv-desc { 
+        font-size: 13px;
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+      .uk-grad-job-resume-wrap .shocial-icone-wrap-cv .sec-cv-desc  {
+
+      }
+
+      .uk-grad-job-resume-wrap .shocial-icone-wrap-cv .sec-cv-desc .s-title {
+        font-size: 13px;
+      }
+      .shocial-icone-wrap-cv .sec-cv-desc {
+        margin-bottom: 0;
+      }
+      .shocial-link-wrap .shocial-link-list-wrap .shocial-link-list-item {
+        font-size: 12px; 
+        font-weight: 600; 
+        color: #545B73;
+        margin-bottom: 5px;
+      }
+      .shocial-link-wrap .shocial-link-list-wrap .shocial-link-list-item  a {
+        color: #545B73;
+      }
+      .cv-uk-uni-wrap {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 5px;
+      }
+      .cv-uk-uni-wrap .cv-uk-uni-left {
+        width: 60%;
+      }
+       .cv-uk-uni-wrap .cv-uk-uni-right {
+          width: 40%;
+          text-align: right;
+       }
+        .cv-uk-uni-wrap .cv-uk-uni-right.year-wrap .uni-right-date {
+          font-size: 9px; 
+          font-weight: 600; 
+          color: #545B73; 
+          text-align: right; 
+          padding-right: 0; 
+          padding-top: 5px; 
+        }
+      .cv-uk-uni-wrap .cv-uk-uni-name {
+        font-size: 11px;
+        font-weight: 600;
+      }
+      .cv-uk-uni-wrap .cv-uk-uni-name-desc {
+        font-size: 9px;
+        margin-bottom: 5px;
+      }
+      .qualifications-ul-list {
+        font-size: 9px;
+        font-weight: 600;
+        margin: 0;
+        padding-left: 3px;
+        color: #545B73;
+      }
+      .designe-item-wrap-cv-list {
+        font-size: 13px; 
+        font-weight: 600; 
+        margin-top: 3px; 
+        padding-left: 15px; 
+        color: #545B73;
+      }
+      .designe-item-wrap-cv-list .designe-item-wrap-cv-item {
+        margin-bottom: 5px; 
+        list-style: disc;
+      }
+      .shocial-icone-wrap-cv {
+        margin-bottom: 6px;
+      }
+      .shocial-icone-wrap-cv p.sec-cv-desc.style-2 {
+        font-weight: 500;
+        margin-top: 10px;
+      }
+      .shocial-icone-wrap-cv p.sec-cv-desc.style-2 strong {
+        font-size: 10px;
+      }
+      .shocial-icone-wrap-cv p.sec-cv-desc.style-2 .project-start {
+        text-decoration: underline;
+      }
+      .isolation-biophysical p.biophysical-desc {
+        font-size: 13px;
+        margin-bottom: 7px;
+      }
+      .isolation-biophysical p.biophysical-desc strong {
+        font-size: 13px;
+      }
+      .isolation-biophysical {
+        margin-bottom: 15px;
+        margin-top: 16px;
+      }
+      .cv-school-bold .cv-h-school-left, .cv-school-bold .item-cv-h-school {
+        width: 70%;
+      }
+      .cv-school-bold .cv-h-school-right , .cv-school-bold .item-cv-h-s-year {
+        width: 30%;
+      }
+      .cv-school-bold {
+        display: flex;
+        flex-wrap: wrap;
+        font-size: 12px;
+        align-items: center;
+      }
+      .cv-school-bold .cv-h-school-left {
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+      .cv-school-bold .cv-h-school-right {
+        text-align: right;
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+      .item-cv-h-s-year {
+        text-align: right;
+        font-weight: 600;
+        margin-bottom: 3px;
+      }
+      .item-cv-h-school {
+        margin-bottom: 3px;
+      }
+      .cv-desc {
+        font-size: 12px;
+      }
+      .cv-desc strong {
+        font-size: 11px;
+      }
+      .employement-an-cv .employement-title {
+        font-weight: 700;
+        font-size: 13px;
+      }
+      .employement-an-cv {
+        margin-top: 20px;
+      }
+      .employement-an-cv p.employement-desc {
+        font-size: 12px;
+        margin-top: 5px;
+      }
+      .cv-desc-action {
+        text-decoration: underline;
+      }
+      .employ-info-an-cv {
+        display: flex;
+        justify-content: space-between;
+        font-size: 11px;
+        font-weight: 600;
+        margin-bottom: 4px;
+      }
+      .employ-info-an-cv-info .dec {
+        font-size: 12px;
+      }
+      .cv-list-wrap {
+        margin-bottom: 15px;
+        margin-left: 15px;
+      }
+      .cv-list-wrap .cv-list-wrap-item {
+        font-size: 12px;
+        list-style: disc;
+      }
+      .employ-list-an-item ul {        
+        margin: 10px 0 10px 16px;
+      }
+      .employ-list-an-item ul li {
+        list-style: circle;
+        margin-bottom: 6px;<div class="australia-wrap australia-home australia-in-pages australia-benr-shot-h my-cvs">
+    <div class="choose-your-template">
+        <div class="get-personal style-2 resume-page-wrap">
+            <div class="container">
+                <div class="resume-page">
+                    <table class="resume-table">
+                        <tbody>
+                            <tr>
+                                <td class="table-wrapper">
+                                    <table style="width: 100%;">
+                                        <tbody>
+                                            <tr>
+                                                <td>
+                                                    <table style="width: 100%;">
+                                                        <tbody>
+                                                            <tr>
+                                                                <td>
+                                                                    <table style="width: 100%;">
+                                                                        <tbody>
+                                                                            <tr class="cv-block personal-details"
+                                                                                id="block-personal_details"></tr>
+                                                                            <tr>
+                                                                                <td class="personal-header">
+                                                                                    <h6 class="editable"
+                                                                                        contenteditable="true"
+                                                                                        data-placeholder="Janet Monet">
+                                                                                    </h6>
+                                                                                    <p>
+                                                                                        <span>
+                                                                                            <a class="editable"
+                                                                                                contenteditable="true"
+                                                                                                data-placeholder="+91-8599569865"
+                                                                                                href="#0"></a>
+                                                                                        </span>
+                                                                                        <span>
+                                                                                            <a class="editable"
+                                                                                                contenteditable="true"
+                                                                                                data-placeholder="amar3252@gmail.com"
+                                                                                                href="#0"></a><span>,</span>
+                                                                                        </span>
+                                                                                        <span>
+                                                                                            <a class="editable"
+                                                                                                contenteditable="true"
+                                                                                                data-placeholder="www.ashketchum.com"
+                                                                                                href="#0"></a><span>,</span>
+                                                                                        </span>
+                                                                                        <span class="editable"
+                                                                                            contenteditable="true"
+                                                                                            data-placeholder="Ghandhi path, jaipur, Rajasthan (303328)"></span>
+                                                                                    </p>
+                                                                                </td>
+                                                                            </tr>
+                                                                        </tbody>
+                                                                    </table>
+                                                                </td>
+                                                            </tr>
+
+                                                            <tr id="block-experience" class="cv-block experience">
+                                                                <td>
+                                                                    <h6 class="section-title"
+                                                                        data-placeholder="EXPERIENCE">EXPERIENCE
+                                                                    </h6>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <table style="width: 100%;">
+                                                                        <tbody>
+                                                                            <tr>
+                                                                                <td style="width: 70%;">
+                                                                                    <h6 class="editable entry-title"
+                                                                                        contenteditable="true"
+                                                                                        data-placeholder="Bachelor of Commerce, concentrationin Finance Calgary, Alberta">
+                                                                                    </h6>
+                                                                                    <ul class="entry-ul">
+                                                                                        <li class="editable"
+                                                                                            contenteditable="true"
+                                                                                            data-placeholder="GPA:3.50/4.00">
+                                                                                        </li>
+                                                                                        <li class="editable"
+                                                                                            contenteditable="true"
+                                                                                            data-placeholder="Nexen Undergraduate Scholarship(2016)">
+                                                                                        </li>
+                                                                                        <li class="editable"
+                                                                                            contenteditable="true"
+                                                                                            data-placeholder="JasonLang Scholarship(2015)">
+                                                                                        </li>
+                                                                                    </ul>
+                                                                                </td>
+                                                                                <td style="width: 30%;"
+                                                                                    class="date-info">
+                                                                                    <h6 class="editable"
+                                                                                        contenteditable="true"
+                                                                                        data-placeholder="September 2014 –Current">
+                                                                                    </h6>
+                                                                                    <span class="editable"
+                                                                                        contenteditable="true"
+                                                                                        data-placeholder="(Expected graduation in 2019)"></span>
+                                                                                </td>
+                                                                            </tr>
+                                                                        </tbody>
+                                                                    </table>
+                                                                </td>
+                                                            </tr>
+
+                                                            <tr id="block-additional_information"
+                                                                class="cv-block additional-information">
+                                                                <td>
+                                                                    <h6 class="section-title"
+                                                                        data-placeholder="Additional information">
+                                                                        Additional information</h6>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <table style="width: 100%;">
+                                                                        <tbody>
+                                                                            <tr>
+                                                                                <td>
+                                                                                    <h6 class="editable entry-title"
+                                                                                        contenteditable="true"
+                                                                                        data-placeholder="Big Rock Brewery">
+                                                                                    </h6>
+                                                                                    <h6 class="editable entry-subtitle"
+                                                                                        contenteditable="true"
+                                                                                        data-placeholder="Brand Ambassador">
+                                                                                    </h6>
+                                                                                    <ul class="entry-ul">
+                                                                                        <li class="editable"
+                                                                                            contenteditable="true"
+                                                                                            data-placeholder="Enter content">
+                                                                                        </li>
+                                                                                        <li class="editable"
+                                                                                            contenteditable="true"
+                                                                                            data-placeholder="Enter content">
+                                                                                        </li>
+                                                                                        <li class="editable"
+                                                                                            contenteditable="true"
+                                                                                            data-placeholder="Enter content">
+                                                                                        </li>
+                                                                                        <li class="editable"
+                                                                                            contenteditable="true"
+                                                                                            data-placeholder="Enter content">
+                                                                                        </li>
+                                                                                    </ul>
+                                                                                </td>
+                                                                            </tr>
+                                                                        </tbody>
+                                                                    </table>
+                                                                </td>
+                                                            </tr>
+
+                                                            <tr id="block-education" class="cv-block education">
+                                                                <td>
+                                                                    <h6 class="section-title"
+                                                                        data-placeholder="Educatoin">Educatoin</h6>
+                                                                </td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <table style="width: 100%;">
+                                                                        <tbody>
+                                                                            <tr>
+                                                                                <td style="width: 50%;">
+                                                                                    <h6 class="editable entry-title"
+                                                                                        contenteditable="true"
+                                                                                        data-placeholder="Empirical Energy Markets:">
+                                                                                    </h6>
+                                                                                    <h6 class="editable entry-subtitle"
+                                                                                        contenteditable="true"
+                                                                                        data-placeholder="Usedresearchanddata analysis methods to study and understand different energyeconomics.">
+                                                                                    </h6>
+                                                                                </td>
+                                                                                <td style="width: 50%;">
+                                                                                    <h6 class="editable entry-title"
+                                                                                        contenteditable="true"
+                                                                                        data-placeholder="Introductory Financial Accounting">
+                                                                                    </h6>
+                                                                                    <h6 class="editable entry-subtitle"
+                                                                                        contenteditable="true"
+                                                                                        data-placeholder="Learned basic accounting practices such as how to create balance sheets and bank reconciliations.">
+                                                                                    </h6>
+                                                                                </td>
+                                                                            </tr>
+                                                                        </tbody>
+                                                                    </table>
+                                                                </td>
+                                                            </tr>
+
+                                                            <tr id="block-skills" class="cv-block skills">
+                                                                <td>
+                                                                    <h6 class="section-title"
+                                                                        data-placeholder="My Skills">My Skills</h6>
+                                                                    <h5 class="editable skill-label"
+                                                                        contenteditable="true"
+                                                                        data-placeholder="Language"></h5>
+                                                                    <ul class="skill-list">
+                                                                        <li class="editable" contenteditable="true"
+                                                                            data-placeholder="English"></li>
+                                                                        <li class="editable" contenteditable="true"
+                                                                            data-placeholder="Hindi"></li>
+                                                                        <li class="editable" contenteditable="true"
+                                                                            data-placeholder="Spanish"></li>
+                                                                        <li class="editable" contenteditable="true"
+                                                                            data-placeholder="French"></li>
+                                                                    </ul>
+                                                                    <h5 class="editable skill-label"
+                                                                        contenteditable="true"
+                                                                        data-placeholder="Personal Interest"></h5>
+                                                                    <ul class="skill-list">
+                                                                        <li class="editable" contenteditable="true"
+                                                                            data-placeholder="Chess"></li>
+                                                                        <li class="editable" contenteditable="true"
+                                                                            data-placeholder="Sketching"></li>
+                                                                        <li class="editable" contenteditable="true"
+                                                                            data-placeholder="Reading"></li>
+                                                                        <li class="editable" contenteditable="true"
+                                                                            data-placeholder="Photography"></li>
+                                                                        <li class="editable" contenteditable="true"
+                                                                            data-placeholder="Writing"></li>
+                                                                    </ul>
+                                                                    <h5 class="editable skill-label"
+                                                                        contenteditable="true"
+                                                                        data-placeholder="Skill Selection"></h5>
+                                                                    <ul class="skill-list">
+                                                                        <li class="editable" contenteditable="true"
+                                                                            data-placeholder="Communication"></li>
+                                                                        <li class="editable" contenteditable="true"
+                                                                            data-placeholder="Computer"></li>
+                                                                        <li class="editable" contenteditable="true"
+                                                                            data-placeholder="Leadership"></li>
+                                                                        <li class="editable" contenteditable="true"
+                                                                            data-placeholder="Management"></li>
+                                                                        <li class="editable" contenteditable="true"
+                                                                            data-placeholder="listening"></li>
+                                                                    </ul>
+                                                                </td>
+                                                            </tr>
+
+                                                            <tr id="block-references" class="cv-block references">
+                                                                <td>
+                                                                    <h6 class="section-title"
+                                                                        data-placeholder="REFERENCES">REFERENCES
+                                                                    </h6>
+                                                                    <ul class="references-list">
+                                                                        <li>
+                                                                            <p class="editable" contenteditable="true"
+                                                                                data-placeholder="Hélène Masliah-Gilkarov Technical Expert...">
+                                                                                <a class="editable"
+                                                                                    contenteditable="true"
+                                                                                    data-placeholder="helene.masliah.gilkarov@icpdr.org"
+                                                                                    href="#0"></a>
+                                                                                <a class="editable"
+                                                                                    contenteditable="true"
+                                                                                    data-placeholder="+43 1 26060 4373"
+                                                                                    href="#0"></a>
+                                                                            </p>
+                                                                        </li>
+                                                                    </ul>
+                                                                </td>
+                                                            </tr>
+
+                                                        </tbody>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+      }
+      .employ-list-an-wrap {
+        margin-bottom: 12px;
+      }
+      .skills-cv-design {
+        margin-top: 18px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="body">
+      <div class="choose-your-template">
+        <div class="get-personal style-2 resume-page-wrap">
+          <div class="container"> 
+            <div class="resume-page">
+              <div class="resume-table uk-cv-wrap uk-grad-job-resume-wrap">
+                <div class="cv-main-user-title-wrap">
+                  <div class="cv-block cv-mail-title text-center" id="block-skills">
+                    <h5 class="cv-section-title cv-sec-title-main editable" contenteditable="true" data-placeholder="MAXWELL">STUDENT NAME</h5>
+                    <strong class="cv-main-user-sub" contenteditable="true"> Home Address: </strong>
+                    <ul class="cv-contact">
+                      <li class="item">Telephone: <a href="#0" target="_blank" class="link-ur">0000000</a></li>
+                      <li class="item">Email: <a href="#0" target="_blank" class="link-ur">sname@qub.ac.uk</a></li>
+                      <li class="item">LinkedIn: <a href="https://www.linkedin.com/feed/" target="_blank" class="link-ur">https://www.linkedin.com/feed/</a></li>
+                    </ul>
+                  </div>
+                  <div class="uk-1-sec-wrap">
+                    <div class="sec-card-left">
+                      <div class="sec-card">
+                        <div class="sec-title-wrap">
+                          <h5 class="sec-title">EDUCATION</h5>
+                        </div>
+                        <div class="shocial-icone-wrap-cv">
+                          <p class="sec-cv-desc"><strong class="s-title">NOTE:</strong> University Results are usually optional - consider your grades and if the employer has requested this information.  Ensure that this uses no more than 3/4 lines.</p>
+                        </div>
+                      </div>
+                      <div class="sec-card">
+                        <div class="shocial-icone-wrap-cv">
+                          <p class="sec-cv-desc mb-1"><strong class="s-title">University Name</strong> (if have a previous university Degree)<strong class="s-title">Insert Degree Name – Insert years of study</strong>
+                          Select a maximum of 9 modules, ideally predominantly from Final/pre-final Year ( best result to date)</p>
+                          <ul class="sec-cv-level-list">
+                            <li class="sec-cv-level"><span class="sec-cv-level-number"> Level 3:</span>  Module Title (Mark), Module Title (Mark), Module Title (Mark)</li>
+                            <li class="sec-cv-level"><span class="sec-cv-level-number"> Level 2:</span>  Module Title (Mark), Module Title (Mark), Module Title (Mark)</li>
+                            <li class="sec-cv-level"><span class="sec-cv-level-number"> Level 1:</span>  Module Module Title (Mark), Module Title (Mark), Module Title (Mark)</li>
+                          </ul>                              
+                        </div>
+                        <div class="shocial-icone-wrap-cv">
+                          <p class="sec-cv-desc style-2 mb-1"> <span class="project-start"> Projects:</span> <strong> NOTE: </strong> optional section to draw out some aspects of your course which may interest the reader – could be actual projects, group work, or significant pieces of assessment which may be of interest to the organisation</p>
+                        </div>
+                        <div class="isolation-biophysical">
+                          <p class="biophysical-desc"><strong>Isolation & Biophysical Properties of DNA</strong> - Extracting DNA from split peas through working in groups of 2 using a salt solution and centrifugation</p>
+                          <p class="biophysical-desc"><strong>Geographical Information Systems</strong> - ArcGIS - compiled distribution maps through species analysis and spatial data for pine marten distribution across Northern Ireland.</p>
+                          <p class="biophysical-desc"><strong>Short title in bold</strong> - ArcGIS - compiled distribution maps through species analysis and spatial data for pine marten distribution across Northern Ireland.</p>
+                          <p class="biophysical-desc"><strong>Short title in bold</strong> - ArcGIS - compiled distribution maps through species analysis and spatial data for pine marten distribution across Northern Ireland.</p>
+                        </div>
+                        <div class="cv-school-bold">
+                          <div class="cv-h-school-left">
+                            Name of School – Bold 
+                          </div>
+                          <div class="cv-h-school-right">
+                            {Insert years of study}
+                          </div>
+                          <div class="item-cv-h-school">
+                            Level: XXXXXXXXXXXXXXX include grades 
+                          </div>
+                          <div class="item-cv-h-s-year">
+                            20XX
+                          </div>
+                          <div class="item-cv-h-school">
+                            GCSE: XXXXXXXXXXXXXXXXXXXXXXXXXXX
+                          </div>
+                          <div class="item-cv-h-s-year">
+                            20XX
+                          </div>
+                        </div>
+                        <div class="cv-desc">
+                          <strong> *NOTE:</strong> Highlight any academic achievements from second level which can be highlighted 
+                        </div>
+                        <div class="employement-an-cv">
+                          <span class="sec-title">EMPLOYMENT </span>
+                          <p class="cv-desc">*NOTE: Start sentences with <span class="cv-desc-action"> action verbs,</span> focus on achievements and reference skills developed when possible.  Relate the responsibilities to Job description criteria, skill, other requirements</p>
+                        </div>
+                        <div class="employ-info-an-cv">
+                          <div class="left text-employ">
+                            {Employer Name}
+                          </div>
+                          <div class="center text-employ">
+                            {Placement Job Title}
+                          </div>
+                          <div class="right text-employ">
+                            {Employment Dates (Month,  Year, From-to)}
+                          </div>
+                        </div>
+                        <div class="employ-info-an-cv-info">
+                          <p class="dec">Prioritise significant Work Experiences. Place most recent experience first. “Relevant Work Experience” and “Other Work Experience” sections may be used to differentiate.</p>
+                        </div>
+                        <div class="employ-list-an-cv">
+                          <ul class="cv-list-wrap">
+                            <li class="cv-list-wrap-item">State Key Responsibility 1, 2 and 3 and try to relate each to job requirement</li>
+                            <li class="cv-list-wrap-item"> Provide examples and context E.g., Event Assistant providing clear communication to large audiences to ensure safety and exception event experience prior during and on exiting performances under supervision of Event Manager</li>
+                            <li class="cv-list-wrap-item"> Other examples may include (ensure these are accurate, correct, and true)
+                              <ul>
+                                <li> Assisting the Quality Technician to keep accurate records of all laboratory samples and tests and writing of relevant reports</li>
+                                <li>  Attending weekly team meetings and contributing information to support continuous improvement of customer/client experience/other relevant process</li>
+                              </ul>
+                            </li>
+                            <li class="cv-list-wrap-item">State Key Responsibility 1, 2 and 3 and try to relate each to job requirement</li>
+                          </ul>
+                        </div>
+                        <div class="employ-info-an-cv">
+                          <div class="left text-employ">
+                            University X 
+                          </div>
+                          <div class="center text-employ">
+                            Student Assistant
+                          </div>
+                          <div class="right text-employ">
+                            Sept - Feb 20XX
+                          </div>
+                        </div>
+                        <div class="employ-list-an-cv">
+                          <ul class="cv-list-wrap">
+                            <li class="cv-list-wrap-item">Investigated the relationship between {subject X} and {subject Y} using {named methodology or other professional approach}</li>
+                            <li class="cv-list-wrap-item">Conducted a simulation of a {item/subject under analysis} and developed and presented results/written report or presentation to {named audience}</li>
+                            <li class="cv-list-wrap-item">Identified the potential risk or health and safety hazards of the experiments of the above through XXXX risk assessment</li>                            
+                          </ul>
+                        </div>
+                        <div class="employ-info-an-cv">
+                          <div class="left text-employ">
+                            Casino Royale
+                          </div>
+                          <div class="center text-employ">
+                            Customer Service Lead
+                          </div>
+                          <div class="right text-employ">
+                            June 20XX – June 20YY
+                          </div>
+                        </div>
+                        <div class="employ-list-an-cv">
+                          <ul class="cv-list-wrap">
+                            <li class="cv-list-wrap-item">Greeted and served customers in a knowledgeable, polite and cheerful manner</li>
+                            <li class="cv-list-wrap-item">Routinely attentive to customer needs, resolved queries and complaints to ensure excellent customer service.  This helped to improve my personal confidence and communication skills</li>
+                            <li class="cv-list-wrap-item">Handled cash and processed customer bills using EPOS system</li>                            
+                          </ul>
+                        </div>
+                        <div class="cv-desc">
+                          <strong>*Note:</strong> the above examples are illustrative only.  Provide examples that are true of your experience
+                        </div>
+                        <div class="employement-an-cv">
+                          <span class="sec-title">VOLUNTEERING</span>                                                    
+                        </div>
+                        <div class="employ-info-an-cv">
+                          <div class="left text-employ">
+                            Habitat for Humanity 
+                          </div>
+                          <div class="center text-employ">
+                            Team Member
+                          </div>
+                          <div class="right text-employ">
+                            Sep and Feb 20XX
+                          </div>
+                        </div>
+                        <div class="employ-list-an-cv">
+                          <ul class="cv-list-wrap">
+                            <li class="cv-list-wrap-item">Working with children from XXXXXX in activities such as arts, craft, worship and sport </li>
+                            <li class="cv-list-wrap-item"> Portraying different characters as part of the XXXX</li>
+                            <li class="cv-list-wrap-item">Building upon my understanding of ……… language and culture studied in the early stages of secondary school through engagement with local children and other young people</li>                            
+                            <li class="cv-list-wrap-item">Undertaking individual and group fundraising in order to finance the 2week trip, gaining almost £1000 from the group fundraiser and almost £500 from my own fundraising efforts</li>                            
+                          </ul>
+                        </div>
+                        <div class="employement-an-cv">
+                          <span class="sec-title">RELEVANT SKILLS </span>
+                          <div class="cv-desc">
+                            <strong> *NOTE:</strong> Optional section if you have good work experience. Non-vocational students may wish or focus on ‘softer skills’ such as communication, teamwork, problem solving, language, leadership, adaptability, time and project management.  Vocational students are advised to also  highlight Technical skills such as commercial awareness, design, Laboratory, Field work, clinical skills, IT/software skills, or specific analytical skills. 
+                          </div>
+                        </div>
+                        <div class="skills-cv-design">
+                          <div class="cv-desc">
+                            EXAMPLES OF SKILLS RELEVANT TO MOST/ALL GRADUATE JOBS 
+                          </div>
+                          <div class="cv-desc">
+                            <span class="cv-desc-action"> Transferrable or Soft Skills</span>  (align with job description and criteria, examples below)
+                          </div>
+                          <div class="employ-list-an-cv">
+                            <ul class="cv-list-wrap">
+                              <li class="cv-list-wrap-item">Communication Skills - brief explanation of how utilised or level of skill</li>
+                              <li class="cv-list-wrap-item">Teamwork  Skills - brief explanation of how utilised or level of skill</li>
+                              <li class="cv-list-wrap-item">Project Management Skills - brief explanation of how utilised or level of skill</li>                              
+                            </ul>
+                          </div>
+                        </div>
+                        <div class="skills-cv-design">                         
+                          <div class="cv-desc">
+                            <span class="cv-desc-action">Digital, IT, Software Skills</span>  (will be relevant to all employers to include IT Skills on your CV)
+                          </div>
+                          <div class="employ-list-an-cv">
+                            <ul class="cv-list-wrap">
+                              <li class="cv-list-wrap-item">MS Office 365 E.g., MS Excel, PowerPoint, Co-pilot AI, PowerBi, Outlook, Word etc – briefly explanation use</li>
+                              <li class="cv-list-wrap-item">Teamwork  Skills - brief explanation of how utilised or level of skill</li>
+                              <li class="cv-list-wrap-item">AI/ChatGPT etc, SPSS, R, Blast, SAGE,  AutoCAD- brief explanation of how utilised</li>                              
+                            </ul>
+                          </div>
+                          <div class="cv-desc">
+                            EXAMPLES OF SKILLS RELEVANT TO SOME VOCATIONAL/TECHNICAL GRADUATE JOBS
+                          </div>
+                        </div>
+                        <div class="skills-cv-design">                         
+                          <div class="cv-desc">
+                            <span class="cv-desc-action">Technical and Laboratory</span>  (if relevant to employer you are approaching)
+                          </div>
+                          <div class="employ-list-an-cv">
+                            <ul class="cv-list-wrap">
+                              <li class="cv-list-wrap-item">Full sentences detailing examples of relevant practical work – techniques used, equipment used</li>                              
+                            </ul>
+                          </div>                          
+                        </div>
+                        <div class="skills-cv-design">                         
+                          <div class="cv-desc">
+                            <span class="cv-desc-action">Field work</span>(if relevant to the employer you are approaching)
+                          </div>
+                          <div class="employ-list-an-cv">
+                            <ul class="cv-list-wrap">
+                              <li class="cv-list-wrap-item">• Full sentences detailing field work example – give specifics and info on any equipment used</li>                              
+                            </ul>
+                          </div>                          
+                        </div>
+                        <div class="employement-an-cv">
+                          <span class="sec-title">ACHIEVEMENTS / INTERESTS</span>
+                          <div class="cv-desc">
+                            Use sub sections <strong class="cv-desc-action">relevant to you</strong> you have flexibility with what headings you use.
+                          </div>
+                        </div>
+                        <div class="skills-cv-design">                         
+                          <div class="cv-desc">
+                            <span class="cv-desc-action">Sport/Drama and/or Music</span> <br> Full sentences explain level of involvement – give context, note achievements and skills gained <br> <strong>20XX-20YY</strong>
+                          </div>                                                    
+                        </div>
+                        <div class="skills-cv-design">                         
+                          <div class="cv-desc">
+                            <span class="cv-desc-action">Societies/Memberships etc.</span> <br> E.g. Member of Institute of Food Science & Technology 20XX-20YY.  *Note:  Socialising, cinema, playing computer games are not appropriate for this section. 
+                          </div>  
+                                                                               
+                        </div>
+                        <div class="skills-cv-design">
+                          <div class="cv-desc">
+                            <strong>REFERENCES:</strong> AVAILABLE ON REQUEST
+                          </div>
+                        </div>
+                      </div>
+                    </div>                    
+                  </div>
+                </div>
+              </div>           
+            </div>
+          </div>
+        </div>       
+      </div>
+    </div>
+    <!-- Button trigger modal -->
+
+

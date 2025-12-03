@@ -1,0 +1,265 @@
+.sec-title-main {
+    font-size: 33px;
+    text-align: center;
+    color: #21242C;
+    font-weight: 500;
+    margin-bottom: 0;
+}
+
+.personal-details .ditaile-info-wrap {
+    display: flex;
+    align-items: center;
+}
+
+.personal-details .ditaile-info-wrap .left,
+.personal-details .ditaile-info-wrap .right {
+    width: 50%;
+}
+
+.personal-details .ditaile-info-wrap .right {
+    text-align: right;
+}
+
+.ditaile-info-wrap .personal-desc {
+    font-weight: 400;
+    font-size: 14px;
+    margin: 0;
+    line-height: 150%;
+    padding-left: 0;
+    margin-bottom: 6px;
+    background-size: 13px;
+    background-repeat: no-repeat;
+    background-position: left top 3px;
+}
+
+.personal-desc .personal-desc-link {
+    color: #545B73;
+}
+
+.sec-title {
+    font-size: 14px;
+    color: #000000;
+    display: block;
+    padding: 7px 8px 5px;
+    background-color: #D9D9D9;
+    margin-bottom: 9px;
+    font-weight: 800;
+    line-height: 19px;
+}
+
+.edu-det-wrap {
+    display: flex;
+    font-size: 14px;
+    color: #000000;
+    margin-bottom: 0;
+}
+
+.edu-det-wrap .edu-col-0 {
+    width: 60%;
+}
+
+.edu-det-wrap .left .had-top {
+    font-size: 14px;
+    color: #000000;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.edu-det-wrap .edu-col-1 {
+    width: 40%;
+    text-align: right;
+}
+
+.edu-det-wrap .edu-det-2 {
+    font-size: 14px;
+    color: #000000;
+    display: block;
+}
+
+.skill-list {
+    margin-left: 18px;
+    margin-top: 10px;
+}
+
+.skill-list .skill-item {
+    font-size: 14px;
+    color: #000000;
+    list-style: disc;
+    margin-bottom: 5px;
+    width: 100%;
+}
+
+.short-courses .sh-cou-li-wrap .sh-cou-li-item.cert-col-0 {
+    width: 40%;
+    font-size: 14px;
+}
+
+.short-courses .sh-cou-li-wrap .sh-cou-li-item.cert-col-0.heading {
+    font-weight: 800;
+}
+
+.short-courses .sh-cou-li-wrap .sh-cou-li-item.cert-col-1 {
+    width: 33.33%;
+    font-size: 14px;
+    text-align: left;
+}
+
+.short-courses .sh-cou-li-wrap .sh-cou-li-item.cert-col-2 {
+    width: 33.33%;
+    font-size: 14px;
+    text-align: right;
+}
+
+.sh-cou-li-wrap {
+    display: flex;
+}
+
+.edu-det-wrap {
+    display: flex;
+    font-size: 14px;
+    color: #000000;
+    margin-bottom: 0;
+}
+
+.edu-det-wrap .left {
+    width: 60%;
+}
+
+.edu-det-wrap .left .had-top {
+    font-size: 14px;
+    color: #000000;
+    margin-bottom: 5px;
+    font-weight: 700;
+    display: block;
+}
+.edu-det-wrap .right .editable {
+  display: block;
+  text-align: right;
+  direction: revert;
+}
+.edu-det-wrap .right {
+    width: 40%;
+    text-align: right;
+}
+
+
+.cv-editor {
+    background-image: url(/front/imgs/editor-imgs/cveditor-bgimage.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    box-shadow: 0 6px 26px rgb(0 0 0 / 9%);
+    position: relative;
+    padding: 15px;
+    margin: 0 auto;
+    border-radius: 0;
+}
+
+.block {
+    padding: 10px;
+    transition: all 0.35s;
+    border: solid 2px #000;
+    border-color: transparent;
+}
+
+.block.highlight[data-v-68f42233] {
+    background: #ffffff;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    border-color: #000;
+}
+
+.d-none-for-this-cv1 {
+    display: none;
+}
+
+.experience-list {
+    margin-left: 20px;
+    margin-top: 6px;
+}
+
+.experience-list li {
+    list-style: disc;
+    margin-bottom: 5px;
+}
+
+.edu-det-2.editable.cv-2 {
+    display: none;
+}
+
+.sh-cou-li-wrap {
+    display: flex;
+}
+
+.sh-cou-li-wrap .sh-cou-li-item.pro-dev-0{
+    width: 40%;
+    font-size: 14px;
+}
+
+.sh-cou-li-wrap .sh-cou-li-item.pro-dev-1 {
+    width: 33.33%;
+    font-size: 14px;
+    text-align: left;
+}
+
+.sh-cou-li-wrap .sh-cou-li-item.pro-dev-2{
+    width: 33.33%;
+    font-size: 14px;
+    text-align: right;
+}
+
+.short-courses .sh-cou-li-wrap .sh-cou-li-item.pro-dev-0 {
+    width: 40%;
+    font-size: 14px;
+}
+
+.short-courses .sh-cou-li-wrap .sh-cou-li-item.pro-dev-1.heading {
+    font-weight: 800;
+}
+
+.short-courses .sh-cou-li-wrap .sh-cou-li-item.pro-dev-1{
+    width: 33.33%;
+    font-size: 14px;
+    text-align: left;
+}
+
+.short-courses .sh-cou-li-wrap .sh-cou-li-item.pro-dev-2{
+    width: 33.33%;
+    font-size: 14px;
+    text-align: right;
+}
+
+.sec-title-wrap .text-cv-center {
+  text-align: center;
+}
+.sec-title-wrap .text-cv-center .sec-title-main {
+  display: inline-block;
+}
+
+.ditaile-info-wrap .personal-desc , .edu-det-wrap .right , .short-courses .sh-cou-li-wrap .sh-cou-li-item.three-item {
+  direction: rtl;
+}
+.personal-details .ditaile-info-wrap .left .personal-desc {
+  direction: ltr;
+}
+
+.control-btn.remove-row-btn {
+  position: absolute;
+  right: auto;
+  left: -41px;
+  z-index: 10;
+  background-color: #3e55f9;
+  top: -6px;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  padding: 1px 6px;
+}
+.edu-det-wrap {
+ position: relative;
+}
+.skill-list .skill-item {
+    position: relative;
+}
+.exp-row ,.sh-cou-li-wrap ,.sh-cou-li-wrap,.skill-row {
+    position: relative;
+}

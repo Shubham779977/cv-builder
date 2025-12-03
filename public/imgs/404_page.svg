@@ -1,0 +1,30 @@
+<svg width="628" height="499" viewBox="0 0 628 499" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0)">
+<path d="M479.622 215.92V247.5M479.622 281.118V267.875M493.884 218.976C496.261 228.824 496.737 248.315 479.622 247.5M479.622 247.5V267.875M479.622 267.875C472.491 269.233 459.044 265.43 462.304 239.351" stroke="#ADB1D7" stroke-width="6.11235" stroke-linecap="round"/>
+<path d="M134.663 246.828V262.618M134.663 279.427V272.805M141.647 248.356C142.811 253.28 143.044 263.025 134.663 262.618M134.663 262.618V272.805M134.663 272.805C131.171 273.484 124.587 271.583 126.183 258.543" stroke="#ADB1D7" stroke-width="4.0749" stroke-linecap="round"/>
+<path d="M177.062 284.071L329.414 103.575C329.414 108.271 366.393 119.227 384.882 124.119L355.299 350.106L177.062 284.071Z" fill="#F4F7FC"/>
+<path opacity="0.5" d="M177.062 284.071L329.414 103.575C329.414 108.271 366.393 119.227 384.882 124.119L355.299 350.106L177.062 284.071Z" fill="url(#paint0_linear)"/>
+<rect x="326.832" y="97.1465" width="4.40827" height="16.1636" transform="rotate(35.7813 326.832 97.1465)" fill="#3E55F9"/>
+<circle cx="315.998" cy="114.695" r="7.34711" transform="rotate(35.7813 315.998 114.695)" fill="#3E55F9"/>
+<rect x="383.25" y="120.375" width="4.40827" height="16.1636" transform="rotate(8.06342 383.25 120.375)" fill="#3E55F9"/>
+<circle cx="381.819" cy="140.949" r="7.34711" transform="rotate(8.06342 381.819 140.949)" fill="#3E55F9"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M306.892 75.4399C313.003 92.7704 329.802 109.155 352.781 117.827C375.761 126.499 399.196 125.298 415.233 116.325C397.829 111.746 379.186 105.804 360.042 98.5799C340.9 91.3559 322.981 83.4998 306.892 75.4399Z" fill="#3E55F9"/>
+<ellipse cx="366.531" cy="81.3945" rx="121.962" ry="18.3678" transform="rotate(20.6755 366.531 81.3945)" fill="#2DE2AB"/>
+<ellipse cx="367.049" cy="80.0198" rx="121.962" ry="16.8983" transform="rotate(20.6755 367.049 80.0198)" fill="#1C233A"/>
+<path d="M321.685 64.6885C337.827 72.1335 350.379 77.656 365.75 83.4566C381.109 89.2526 392.818 92.8862 411.229 98.4806C415.841 75.6016 403.342 52.0964 380.796 43.588C358.25 35.0796 333.339 44.467 321.685 64.6885Z" fill="#3E55F9"/>
+<path d="M850.635 800.027C850.635 800.027 606.406 397.936 305.135 397.936C3.86368 397.936 -240.365 800.027 -240.365 800.027C-240.365 498.756 3.86368 254.527 305.135 254.527C606.406 254.527 850.635 498.756 850.635 800.027Z" fill="url(#paint1_linear)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear" x1="390.995" y1="21.9195" x2="296.635" y2="246.439" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4986E7"/>
+<stop offset="1" stop-color="#4986E7" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint1_linear" x1="305.135" y1="254.527" x2="304.635" y2="401.936" gradientUnits="userSpaceOnUse">
+<stop stop-color="#DCE7F9"/>
+<stop offset="1" stop-color="#EBECF5" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="clip0">
+<rect width="628" height="498" fill="white" transform="translate(0 0.0961914)"/>
+</clipPath>
+</defs>
+</svg>

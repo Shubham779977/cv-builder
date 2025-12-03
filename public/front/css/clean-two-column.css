@@ -1,0 +1,50 @@
+.cv-template.clean-two-column {
+    font-family: 'Verdana', sans-serif;
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+    background-color: #f0f0f0;
+}
+
+.clean-two-column .block-title {
+    font-size: 24px;
+    color: #4CAF50;
+    border-bottom: 2px solid #4CAF50;
+    margin-bottom: 10px;
+}
+
+.clean-two-column .cv-block {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.clean-two-column .two-columns {
+    display: flex;
+    gap: 20px;
+}
+
+.clean-two-column .two-columns .cv-block {
+    flex: 1;
+}
+
+.clean-two-column .skills-list li {
+    display: inline-block;
+    margin-right: 10px;
+    background-color: #4CAF50;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.placeholder-style {
+  color: #999 !important;
+  font-style: italic;
+}
+
+/* .selected-row {
+  border: 1px solid #007bff;
+  padding: 4px;
+  border-radius: 4px;
+} */

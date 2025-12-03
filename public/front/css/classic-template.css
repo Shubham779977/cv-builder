@@ -1,0 +1,66 @@
+.sec-title-wrap {
+  padding: 20px 0 0;
+}
+.sec-title-wrap.cv-2 {
+  text-align: center;
+}
+.sec-title-wrap .sec-title-main {
+ display: inline-block;
+ font-size: 33px;
+}
+.resume-mail-desc {
+  width: 381px;
+  margin: 0 auto;
+  font-size: 12px;
+  text-align: center;
+}
+.resume-mail-desc a {
+  color: #21242C;
+  display: inline-block;
+}
+.ditaile-info-wrap.cv-1 {
+    display: none;
+}
+.resume-mail-desc.cv-2 {
+    display: block;
+}
+.experience-title {
+    font-size: 15px;
+    width: 361px;
+    font-weight: 600;
+    color: #212529;
+}
+.experience-list-wrap {
+  display: flex;
+  margin-bottom: 10px;
+}
+.experience-list-wrap .left {
+  width: 70%;
+}
+.experience-list-wrap .right {
+  width: 30%;
+  text-align: right;
+}
+.edu-col-year.cv-2{
+  display: block;
+  color: #717378; 
+  font-size: 13px; 
+  margin-bottom: 0; 
+  text-transform: uppercase;
+}
+
+.experience-list {
+    font-size: 14px;
+    padding-left: 15px;
+    margin-top: 15px;
+    font-weight: 700;
+    color: #717378;
+    margin-top: 0;
+}
+.experience-list li {
+    list-style: disc;
+    margin-bottom: 3px;
+}
+.edu-det-2.cv-2 {
+    display: none;
+}

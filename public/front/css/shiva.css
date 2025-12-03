@@ -1,0 +1,242 @@
+.cv-sec-title-main {
+        font-size: 25px; 
+        color: #1C233A;
+        letter-spacing: 0; 
+        line-height: 26px;
+        margin-top: 0; 
+        margin-bottom: 5px;
+      }
+      .cv-main-user-sub {
+        font-size: 16px;
+        letter-spacing: 0;
+        line-height: 10px;
+      }
+      ul.sec-cv-level-list li.sec-cv-level span.sec-cv-level-number {
+        text-decoration: underline;
+      }
+      .cv-contact {
+        margin-top: 10px;
+      }
+      .cv-contact {
+        font-size: 13px;
+      }
+      ul.sec-cv-level-list li.sec-cv-level {
+          font-size: 12px;
+          margin-bottom: 5px;
+          color: #545B73;
+          font-weight: 600;
+      }
+      .cv-contact .item {
+        display: inline-block;
+        font-weight: 600;
+      }
+      .cv-contact .item .link-ur {
+        color: #000;
+        font-weight: 200;
+      }
+      .uk-grad-job-resume-wrap {
+        max-width: 550px;
+        background-color: #fff;
+        margin: 0 auto; 
+        padding: 29px 28px;
+      }
+      .uk-cv-resume-wrap .cv-main-user-sub {
+        font-size: 14px;
+        color: #545B73;
+        letter-spacing: 0;
+        line-height: 10px;
+      }
+      .sec-title {
+        font-size: 14px;
+        line-height: 22px;
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+      .uk-1-sec-wrap .sec-card-left , .uk-1-sec-wrap .sec-card-right  {
+        padding-top: 24px;
+      }
+      .shocial-icone-wrap-cv .shocial-icone {
+        background-size: 10px; 
+        background-repeat: no-repeat; 
+        background-position: left top 3px; 
+        margin-bottom: 0; 
+        font-weight: 600;  
+        font-size: 9px; 
+        padding-left: 19px; 
+        margin-bottom: 6px; 
+      }
+      .shocial-icone-wrap-cv .shocial-icone a {
+        color: #545B73;
+      }
+      .uk-grad-job-resume-wrap .shocial-icone-wrap-cv .sec-cv-desc { 
+        font-size: 13px;
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+      
+
+      .uk-grad-job-resume-wrap .shocial-icone-wrap-cv .sec-cv-desc .s-title {
+        font-size: 13px;
+      }
+      .shocial-icone-wrap-cv .sec-cv-desc {
+        margin-bottom: 0;
+      }
+      .shocial-link-wrap .shocial-link-list-wrap .shocial-link-list-item {
+        font-size: 12px; 
+        font-weight: 600; 
+        color: #545B73;
+        margin-bottom: 5px;
+      }
+      .shocial-link-wrap .shocial-link-list-wrap .shocial-link-list-item  a {
+        color: #545B73;
+      }
+      .cv-uk-uni-wrap {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 5px;
+      }
+      .cv-uk-uni-wrap .cv-uk-uni-left {
+        width: 60%;
+      }
+       .cv-uk-uni-wrap .cv-uk-uni-right {
+          width: 40%;
+          text-align: right;
+       }
+        .cv-uk-uni-wrap .cv-uk-uni-right.year-wrap .uni-right-date {
+          font-size: 9px; 
+          font-weight: 600; 
+          color: #545B73; 
+          text-align: right; 
+          padding-right: 0; 
+          padding-top: 5px; 
+        }
+      .cv-uk-uni-wrap .cv-uk-uni-name {
+        font-size: 11px;
+        font-weight: 600;
+      }
+      .cv-uk-uni-wrap .cv-uk-uni-name-desc {
+        font-size: 9px;
+        margin-bottom: 5px;
+      }
+      .qualifications-ul-list {
+        font-size: 9px;
+        font-weight: 600;
+        margin: 0;
+        padding-left: 3px;
+        color: #545B73;
+      }
+      .designe-item-wrap-cv-list {
+        font-size: 13px; 
+        font-weight: 600; 
+        margin-top: 3px; 
+        padding-left: 15px; 
+        color: #545B73;
+      }
+      .designe-item-wrap-cv-list .designe-item-wrap-cv-item {
+        margin-bottom: 5px; 
+        list-style: disc;
+      }
+      .shocial-icone-wrap-cv {
+        margin-bottom: 6px;
+      }
+      .shocial-icone-wrap-cv p.sec-cv-desc.style-2 {
+        font-weight: 500;
+        margin-top: 10px;
+      }
+      .shocial-icone-wrap-cv p.sec-cv-desc.style-2 strong {
+        font-size: 10px;
+      }
+      .shocial-icone-wrap-cv p.sec-cv-desc.style-2 .project-start {
+        text-decoration: underline;
+      }
+      .isolation-biophysical p.biophysical-desc {
+        font-size: 13px;
+        margin-bottom: 7px;
+      }
+      .isolation-biophysical p.biophysical-desc strong {
+        font-size: 13px;
+      }
+      .isolation-biophysical {
+        margin-bottom: 15px;
+        margin-top: 16px;
+      }
+      .cv-school-bold .cv-h-school-left, .cv-school-bold .item-cv-h-school {
+        width: 70%;
+      }
+      .cv-school-bold .cv-h-school-right , .cv-school-bold .item-cv-h-s-year {
+        width: 30%;
+      }
+      .cv-school-bold {
+        display: flex;
+        flex-wrap: wrap;
+        font-size: 12px;
+        align-items: center;
+      }
+      .cv-school-bold .cv-h-school-left {
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+      .cv-school-bold .cv-h-school-right {
+        text-align: right;
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+      .item-cv-h-s-year {
+        text-align: right;
+        font-weight: 600;
+        margin-bottom: 3px;
+      }
+      .item-cv-h-school {
+        margin-bottom: 3px;
+      }
+      .cv-desc {
+        font-size: 12px;
+      }
+      .cv-desc strong {
+        font-size: 11px;
+      }
+      .employement-an-cv .employement-title {
+        font-weight: 700;
+        font-size: 13px;
+      }
+      .employement-an-cv {
+        margin-top: 20px;
+      }
+      .employement-an-cv p.employement-desc {
+        font-size: 12px;
+        margin-top: 5px;
+      }
+      .cv-desc-action {
+        text-decoration: underline;
+      }
+      .employ-info-an-cv {
+        display: flex;
+        justify-content: space-between;
+        font-size: 11px;
+        font-weight: 600;
+        margin-bottom: 4px;
+      }
+      .employ-info-an-cv-info .dec {
+        font-size: 12px;
+      }
+      .cv-list-wrap {
+        margin-bottom: 15px;
+        margin-left: 15px;
+      }
+      .cv-list-wrap .cv-list-wrap-item {
+        font-size: 12px;
+        list-style: disc;
+      }
+      .employ-list-an-item ul {        
+        margin: 10px 0 10px 16px;
+      }
+      .employ-list-an-item ul li {
+        list-style: circle;
+        margin-bottom: 6px;
+      }
+      .employ-list-an-wrap {
+        margin-bottom: 12px;
+      }
+      .skills-cv-design {
+        margin-top: 18px;
+      }
